@@ -1,4 +1,4 @@
-# DRYF — Full Product List (316 products)
+# DRYF — Full Product List (326 products)
 
 Auto-generated from `assets/js/data/products.js` — run `npm run docs:products` to refresh.
 Prices are indicative demo prices per 500g (gift hampers per box). Product photos: verified local photos in assets/images/products/ and assets/images/categories/ (see PRODUCT_IMG_MAP in the data file) - no external stock URLs.
@@ -100,7 +100,7 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 30 | 🍈 Turkish Fig String (Anjeer Mala) | Anjeer Mala · अंजीर माला | ₹920 | 💎 Premium | 4–6 months |
 | 31 | 🍑 Apricot Kernels (Khubani Giri) | Khubani Giri · खुबानी गिरी | ₹640 | 💎 Premium | 6 months |
 
-## 🌻 Seeds & Makhana —  (29)
+## 🌻 Seeds & Makhana —  (32)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -133,6 +133,9 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 27 | 🌿 Asafoetida Seeds / Coriander Seeds | Sabut Dhania · साबुत धनिया | ₹130 | ⭐ Must-Have | 9 months |
 | 28 | 🌿 Fennel Seeds (Saunf) | Saunf · सौंफ़ | ₹220 | ⭐ Must-Have | 9 months |
 | 29 | 🍬 Sugar-Coated Fennel (Mishri Saunf) | Mishri Saunf · मिश्री सौंफ़ | ₹190 | ⭐ Must-Have | 6 months |
+| 30 | 💚 Pumpkin Seed Kernels | Pumpkin Seeds Shelled · पम्पकिन गिरी | ₹560 | 💎 Premium | 6–9 months |
+| 31 | 🤍 Sunflower Seed Kernels | Sunflower Seeds Shelled · सूरजमुखी गिरी | ₹340 | 🔥 Popular | 6 months |
+| 32 | 🟡 Muskmelon Seeds (Magaj) Premium | Kharbooja Magaj · खरबूजा मगज | ₹480 | 💎 Premium | 6 months |
 
 ## 🍫 Chocolates —  (40)
 
@@ -225,7 +228,7 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 40 | 🌽 Cornflakes Chivda | Cornflakes Chivda · कॉर्नफ्लेक्स चिवड़ा | ₹180 | 🔥 Popular | 3 months |
 | 41 | 🌶️ Chana Jor Garam | Chana Jor Garam · चना जोर गरम | ₹170 | 🔥 Popular | 3 months |
 
-## 🎁 Gift Hampers & Combos —  (26)
+## 🎁 Gift Hampers & Combos —  (27)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -255,8 +258,9 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 24 | 🍫 Festive Chocolate & Nut Box | Choco-Nut Box · चॉक-नट बॉक्स | ₹949 | 🔥 Popular | 6 months |
 | 25 | 🏠 Housewarming Gift Hamper | Griha Pravesh Hamper · गृह प्रवेश हैम्पर | ₹1399 | 🔥 Popular | — (pack fresh) |
 | 26 | 🪔 Corporate Diwali Gift Box | Corporate Diwali Box · कॉर्पोरेट दीवाली | ₹2199 | 💎 Premium | — (pack fresh) |
+| 27 | 🎀 Mini Dry Fruit Gift Box 250g | Mini Gift Box · मिनी गिफ्ट बॉक्स | ₹549 | ⭐ Must-Have | — (pack fresh) |
 
-## 🍬 Indian Sweets & Traditional — भारतीय मिठास (30)
+## 🍬 Indian Sweets & Traditional — भारतीय मिठास (32)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -290,8 +294,10 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 28 | ⚪ Rasgulla (Pack) | Rasgulla · रसगुल्ला | ₹300 | ⭐ Must-Have | 10–15 days |
 | 29 | 🟡 Kesar Peda | Kesar Peda · केसर पेड़ा | ₹620 | 🔥 Popular | 10–15 days |
 | 30 | 🤍 Coconut Barfi | Nariyal Barfi · नारियल बर्फी | ₹460 | ⭐ Must-Have | 15–20 days |
+| 31 | 🟠 Jalebi (Pack) | Jalebi · जलेबी | ₹260 | ⭐ Must-Have | 2–3 days |
+| 32 | 🤍 Rasmalai (Pack) | Rasmalai · रसमलाई | ₹420 | 🔥 Popular | 5–7 days |
 
-## 🍯 Health Pantry & More — हेल्थ पैंट्री (33)
+## 🍯 Health Pantry & More — हेल्थ पैंट्री (37)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -328,6 +334,10 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 31 | 🌿 Khus Syrup (Vetiver Sharbat) | Khus Sharbat · खस शरबत | ₹240 | 🔥 Popular | 12 months |
 | 32 | 🥣 Tahini (Sesame Paste) | Tahini · ताहिनी | ₹520 | 💎 Premium | 9 months |
 | 33 | 🟠 Gond (Edible Gum) | Gond · गोंद | ₹780 | 💎 Premium | 12 months |
+| 34 | ⚪ Papad (Urad) | Urad Papad · पापड़ | ₹180 | ⭐ Must-Have | 9 months |
+| 35 | 🟤 Sattu (Roasted Gram Flour) | Sattu · सत्तू | ₹190 | 🔥 Popular | 6 months |
+| 36 | 🌹 Rose Water | Gulab Jal · गुलाब जल | ₹150 | 🔥 Popular | 12 months |
+| 37 | 🌿 Kewra Water | Kewra Jal · केवड़ा जल | ₹160 | 🔥 Popular | 12 months |
 
 ## 🌶️ Whole Spices & Masalas — साबुत मसाले (35)
 

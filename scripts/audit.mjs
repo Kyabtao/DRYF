@@ -318,6 +318,26 @@ check("photo-split batch: poha/berry singles/exotic-nut singles/kaju katli",
   products.find(p=>p.name==="Pine Nuts (Chilgoza)")?.img.includes("products/pine-nuts") &&
   products.find(p=>p.name==="Brazil Nuts")?.img.includes("products/brazil-nuts") &&
   products.find(p=>p.name==="Kaju Katli Style Mewa Barfi")?.img.includes("products/kaju-katli"));
+check("gap-fill 5: jalebi, rasmalai, papad, sattu, floral waters, seed kernels, mini box",
+  ["Jalebi (Pack)","Rasmalai (Pack)","Papad (Urad)","Sattu (Roasted Gram Flour)","Rose Water","Kewra Water",
+   "Pumpkin Seed Kernels","Sunflower Seed Kernels","Muskmelon Seeds (Magaj) Premium","Mini Dry Fruit Gift Box 250g"]
+    .every(n => products.some(p => p.name===n)) &&
+  products.find(p=>p.name==="Jalebi (Pack)")?.img.includes("products/jalebi") &&
+  products.find(p=>p.name==="Rasmalai (Pack)")?.img.includes("products/rasmalai") &&
+  products.find(p=>p.name==="Gulab Jamun (Pack)")?.img.includes("products/gulab-jamun") &&
+  products.find(p=>p.name==="Papad (Urad)")?.img.includes("products/papad") &&
+  products.find(p=>p.name==="Sattu (Roasted Gram Flour)")?.img.includes("products/sattu") &&
+  products.find(p=>p.name==="Rose Water")?.img.includes("products/rose-water") &&
+  products.find(p=>p.name==="Rose Syrup (Gulab Sharbat)")?.img.includes("products/flavoured-water") &&
+  products.find(p=>p.name==="Kewra Water")?.img.includes("products/kewra-water") &&
+  products.find(p=>p.name==="Pumpkin Seed Kernels")?.img.includes("products/pumpkin-seed-kernels") &&
+  products.find(p=>p.name==="Pumpkin Seeds")?.img.includes("products/pumpkin-seeds") &&
+  products.find(p=>p.name==="Sunflower Seed Kernels")?.img.includes("products/sunflower-kernels") &&
+  products.find(p=>p.name==="Sunflower Seeds")?.img.includes("products/sunflower-seeds") &&
+  products.find(p=>p.name==="Muskmelon Seeds (Magaj) Premium")?.img.includes("products/magaj-muskmelon") &&
+  products.find(p=>p.name==="Muskmelon Seeds (Magaj)")?.img.includes("products/magaj-seeds") &&
+  products.find(p=>p.name==="Mini Dry Fruit Gift Box 250g")?.img.includes("products/mini-gift-box") &&
+  products.find(p=>p.name==="Thank You Mini Gift Box")?.img.endsWith("categories/gift.jpg"));
 check("gap-fill 4: chana jor garam, peda, coconut barfi, tahini, gond, choco variety",
   ["Chana Jor Garam","Kesar Peda","Coconut Barfi","Tahini (Sesame Paste)","Gond (Edible Gum)",
    "Chocolate Coated Pretzels","Assorted Chocolate Box","Dark Chocolate Bar 72%",

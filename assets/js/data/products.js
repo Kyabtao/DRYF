@@ -380,7 +380,25 @@ const EXTRA5 = [
 ["Housewarming Gift Hamper","Griha Pravesh Hamper · गृह प्रवेश हैम्पर","gifts",1399,"🏠",2,"— (pack fresh)","Nuts + sweets combo for housewarming visits"],
 ["Corporate Diwali Gift Box","Corporate Diwali Box · कॉर्पोरेट दीवाली","gifts",2199,"🪔",3,"— (pack fresh)","Large branded Diwali box for bulk corporate orders"],
 ];
-RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5);
+/* ---- GAP FILL 5: hot mithai, papad, sattu, floral waters,
+   seed kernels & the mini gift tier ---- */
+const EXTRA6 = [
+/* sweets */
+["Jalebi (Pack)","Jalebi · जलेबी","sweets",260,"🟠",1,"2–3 days","Fresh hot jalebi — morning counter traffic driver"],
+["Rasmalai (Pack)","Rasmalai · रसमलाई","sweets",420,"🤍",2,"5–7 days","Saffron milk-soaked discs; premium chilled counter"],
+/* pantry */
+["Papad (Urad)","Urad Papad · पापड़","pantry",180,"⚪",1,"9 months","Fried/roasted papad; every Indian meal add-on"],
+["Sattu (Roasted Gram Flour)","Sattu · सत्तू","pantry",190,"🟤",2,"6 months","Bihar-special protein flour; summer drink & litti"],
+["Rose Water","Gulab Jal · गुलाब जल","pantry",150,"🌹",2,"12 months","Dessert & puja essential; pairs with kewra"],
+["Kewra Water","Kewra Jal · केवड़ा जल","pantry",160,"🌿",2,"12 months","Biryani & dessert aroma; small bottle, high margin"],
+/* seeds — shelled kernels & the second magaj type */
+["Pumpkin Seed Kernels","Pumpkin Seeds Shelled · पम्पकिन गिरी","seeds",560,"💚",3,"6–9 months","Shelled green pepitas; premium salad & smoothie buyer"],
+["Sunflower Seed Kernels","Sunflower Seeds Shelled · सूरजमुखी गिरी","seeds",340,"🤍",2,"6 months","Ready-to-eat hearts; no shelling needed"],
+["Muskmelon Seeds (Magaj) Premium","Kharbooja Magaj · खरबूजा मगज","seeds",480,"🟡",3,"6 months","Hand-picked pale melon kernels for kheer & sweets"],
+/* gifts */
+["Mini Dry Fruit Gift Box 250g","Mini Gift Box · मिनी गिफ्ट बॉक्स","gifts",549,"🎀",1,"— (pack fresh)","Compact premium box; return gifts & office desks"],
+];
+RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6);
 export const LEVEL_TXT = {1:"⭐ Must-Have",2:"🔥 Popular",3:"💎 Premium / Exotic"};
 const CAT_IMG_POS = ["center","top","bottom","left","right"];
 
@@ -427,6 +445,16 @@ export const PRODUCT_IMG_MAP = [
   [["dark 72", "72%"], P("dark-chocolate-bar.jpg")],
   [["housewarming", "griha pravesh"], P("wedding-hamper.jpg")],
   [["corporate diwali"], P("diwali-hamper.jpg")],
+  [["jalebi"], P("jalebi.jpg")],
+  [["rasmalai"], P("rasmalai.jpg")],
+  [["papad"], P("papad.jpg")],
+  [["sattu"], P("sattu.jpg")],
+  [["kewra"], P("kewra-water.jpg")],
+  [["rose water", "gulab jal"], P("rose-water.jpg")],
+  [["pumpkin seed kernel", "pumpkin seeds shelled", "pepita"], P("pumpkin-seed-kernels.jpg")],
+  [["sunflower seed kernel", "sunflower seeds shelled", "sunflower hearts"], P("sunflower-kernels.jpg")],
+  [["muskmelon seeds (magaj) premium", "kharbooja"], P("magaj-muskmelon.jpg")],
+  [["mini dry fruit gift box"], P("mini-gift-box.jpg")],
   [["kashmiri red chilli", "kashmiri mirch"], P("kashmiri-chillies.jpg")],
   [["red chill"], P("red-chillies.jpg")],
   [["ajwa", "safawi"], P("ajwa-dates.jpg")],
