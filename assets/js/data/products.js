@@ -94,7 +94,6 @@ const RAW = [
 ["Couverture Chocolate Callets","Couverture · कुवर्चर","chocolate",520,"🎂",3,"9–12 months","Real-cocoa-butter baking chocolate for pros"],
 /* ---- ROASTED & MASALA SNACKS ---- */
 ["Peri Peri Almonds","Peri Peri Badam · पेरी पेरी बादाम","snacks",640,"🔥",2,"4–6 months","Spicy roasted almonds; young snackers' favourite"],
-["Smoked Almonds","Smoked Badam · स्मोक्ड बादाम","snacks",660,"🔥",3,"4–6 months","Premium smoky flavour — party & bar snack"],
 ["Masala Cashews","Masala Kaju · मसाला काजू","snacks",690,"🌶️",1,"4–6 months","Chaat-masala cashews; tea-time bestseller"],
 ["Black Pepper Cashews","Kali Mirch Kaju · काली मिर्च काजू","snacks",690,"🌶️",2,"4–6 months","Mild-spicy premium flavour for gifting & travel"],
 ["Roasted Salted Makhana","Namkeen Makhana · मखाना","snacks",290,"🍿",1,"3–4 months","Light guilt-free snack; office & travel packs"],
@@ -122,7 +121,6 @@ const RAW = [
 
 /* ---- MORE PRODUCTS (added for demo e-commerce) ---- */
 const EXTRA = [
-["Cashews W180 King Size","Kaju W180 · काजू W180","nuts",920,"👑",3,"5–6 months","Extra-large king cashews; showpiece premium grade"],
 ["Safawi Dates","Safawi Khajoor · सफ़ावी खजूर","dates",620,"🌴",2,"6–12 months","Dark, chewy Madinah dates; Ramzan premium seller"],
 ["Sukkari Dates","Sukkari Khajoor · सुक्करी खजूर","dates",540,"🌴",2,"6 months","Golden crunchy-sweet 'royal' dates from Qassim"],
 ["Mabroom Dates","Mabroom Khajoor · मबरूम खजूर","dates",780,"🌴",3,"6–12 months","Long, elegant premium dates for gifting"],
@@ -285,7 +283,137 @@ const DATES_MORE = [
 ["Kabkab Dates","Kabkab Khajoor · कबकब खजूर","dates",310,"🌴",2,"6 months","Honey-soft Iranian dates for sweets & daily eating"],
 ["Pitted Seedless Dates","Bina Guthli Khajoor · बिना गुठली खजूर","dates",390,"🌴",1,"6 months","Ready-to-cook seedless dates for laddoo, shakes & baking"],
 ];
-RAW.push(...EXTRA, ...MORE, ...DATES_MORE);
+/* ---- GAP FILL: everyday spices, Indian snacks, sweets & nuts that a
+   real dry-fruit/namkeen shop must stock (kept in their true shelves) ---- */
+const EXTRA2 = [
+/* spices — powders & whole-seed basics the shelf was missing */
+["Turmeric Powder (Haldi)","Haldi Powder · हल्दी पाउडर","spices",120,"🟡",1,"12 months","Everyday cooking essential — sold in every Indian kitchen"],
+["Red Chilli Powder (Lal Mirch)","Lal Mirch Powder · लाल मिर्च","spices",180,"🌶️",1,"12 months","Daily masala; pair with haldi for the base of any gravy"],
+["Coriander Powder (Dhania)","Dhania Powder · धनिया पाउडर","spices",110,"🟤",1,"12 months","High-volume masala; buy in bulk, sell in 100g–500g"],
+["Garam Masala","Garam Masala · गरम मसाला","spices",260,"🫙",1,"12 months","House blend of whole spices — highest repeat purchase"],
+["Kasuri Methi (Dried Fenugreek)","Kasuri Methi · कसूरी मेथी","spices",140,"🍃",1,"12 months","Crushed dried methi; finishes dals, paneer & parathas"],
+["Hing (Asafoetida)","Hing · हींग","spices",420,"🟠",2,"12 months","Strong aroma; small packs, loyal repeat buyers"],
+["Rai (Mustard Seeds)","Rai · राई","spices",80,"🟤",1,"12 months","Tadka essential — cheap, fast-moving filler item"],
+["Methi Dana (Fenugreek Seeds)","Methi Dana · मेथी दाना","spices",90,"🌾",1,"12 months","Dual use: cooking tadka and soaked morning remedy"],
+["Ajwain (Carom Seeds)","Ajwain · अजवाइन","spices",110,"🌿",1,"12 months","Digestion favourite; pairs with jeera on the same shelf"],
+["Saunf (Fennel Seeds)","Saunf · सौंफ","spices",130,"🌱",1,"12 months","Mouth-freshener & after-meal staple; plain (unsweetened)"],
+["Kali Mirch Powder (Black Pepper)","Kali Mirch Powder · काली मिर्च","spices",480,"⚫",2,"12 months","Ground pepper for kitchens, soups & health mixes"],
+/* snacks — the namkeen counter items */
+["Sev Bhujia","Sev Bhujia · सेव भुजिया","snacks",180,"🍜",1,"3 months","India's #1 namkeen; stack near billing for impulse buys"],
+["Moong Dal (Salted)","Namkeen Moong Dal · मूंग दाल","snacks",200,"🟡",1,"3 months","Light crispy dal — pairs with bhujia in combo packs"],
+["Aloo Bhujia","Aloo Bhujia · आलू भुजिया","snacks",170,"🥔",1,"3 months","Potato sev; kids & tea-time bestseller"],
+["Bhel Mix","Bhel Mix · भेल मिक्स","snacks",190,"🥗",2,"3 months","Ready bhel base — add onion & lemon at the counter"],
+["Khatta Meetha Mixture","Khatta Meetha · खट्टा मीठा","snacks",200,"🍋",2,"3 months","Sweet-tangy mixture; strong evening-snack demand"],
+["Masala Chana Jor","Masala Chana Jor · मसाला चना जोर","snacks",160,"🌀",2,"3 months","Flat spicy chana — pairs with roasted chana shelf"],
+["Cornflakes Chivda","Cornflakes Chivda · कॉर्नफ्लेक्स चिवड़ा","snacks",180,"🌽",2,"3 months","Light, crunchy, diet-friendly namkeen option"],
+/* sweets — classic mithai counter beyond barfi/laddoo */
+["Anjeer Barfi (No Sugar)","Anjeer Barfi · अंजीर बर्फी","sweets",890,"💜",3,"15–20 days","Sugar-free fig & nut barfi; premium gifting favourite"],
+["Besan Laddoo","Besan Laddoo · बेसन लड्डू","sweets",420,"🟡",1,"20–25 days","Classic besan laddoo — puja & festival bulk orders"],
+["Motichoor Laddoo","Motichoor Laddoo · मोतीचूर लड्डू","sweets",460,"🟠",1,"10–15 days","Tiny boondi laddoo; celebration & prasad standard"],
+["Dry Fruit Chikki (Mixed)","Mixed Chikki · ड्राई फ्रूट चिक्की","sweets",480,"🥜",2,"20–25 days","Mixed dry-fruit chikki — winter energy seller"],
+["Balushahi","Balushahi · बालूशाही","sweets",380,"🍩",2,"10–15 days","Glazed flaky sweet; regional favourite in the north"],
+["Kalakand","Kalakand · कलाकंद","sweets",520,"🤍",2,"5–7 days","Milk-based grainy sweet; sells fast in winter"],
+["Choco Coated Dates","Choco Dates · चॉकलेट खजूर","sweets",740,"🍫",3,"20–25 days","Dates stuffed with nuts & dipped in chocolate — new-age mithai"],
+/* nuts — the missing premium seed-nut */
+["Chironji (Charoli)","Chironji · चिरोंजी","nuts",1400,"🟤",3,"6 months","Almond-flavoured seed for kheer, sweets & biryani"],
+/* pantry — everyday sweeteners & dry-fruit powders */
+["Rock Sugar (Mishri)","Mishri · मिश्री","pantry",140,"💠",1,"12 months","Puja, prasad & tea sweetener; always in stock"],
+];
+/* ---- GAP FILL 2: grocery staples Indian dry-fruit shops also sell,
+   plus the gift/pantry items that were still thin ---- */
+const EXTRA3 = [
+/* pantry — staples & everyday jars */
+["Moong Dal (Split)","Dhuli Moong Dal · मूंग दाल","pantry",180,"🟡",1,"12 months","Everyday dal; pairs with poha & sabudana on the same shelf"],
+["Masoor Dal (Split)","Masoor Dal · मसूर दाल","pantry",150,"🟠",1,"12 months","Fastest-cooking dal; strong daily demand"],
+["Chana Dal","Chana Dal · चना दाल","pantry",140,"🟤",1,"12 months","For dal, sambhar & besan-based sweets"],
+["Thick Poha","Poha · पोहा","pantry",90,"⚪",1,"6 months","Breakfast staple — high volume, low price, fast turnover"],
+["Sabudana","Sabudana · साबूदाना","pantry",160,"⚪",1,"12 months","Fasting essential for khichdi & vada; peaks in Navratri"],
+["Makhana Flour (Fox Nut)","Makhana Atta · मखाना आटा","pantry",520,"🤍",2,"6 months","Fasting-friendly flour for rotis, porridge & baby food"],
+["Date Syrup","Khajoor Syrup · खजूर सिरप","pantry",380,"🍯",2,"9 months","Natural sugar alternative for health & baking buyers"],
+["Gulkand (Rose Petal Preserve)","Gulkand · गुलकंद","pantry",260,"🌹",2,"9 months","Cooling summer preserve; pairs with paan & thandai"],
+/* nuts — the savoury peanut variant the shelf lacked */
+/* gifts — the corporate/mid-size boxes the range was missing */
+["Corporate Dry Fruit Box","Corporate Box · कॉर्पोरेट बॉक्स","gifts",1899,"💼",3,"— (pack fresh)","Navy & gold 4-compartment box; bulk corporate orders"],
+["Festive Dry Fruit Box (Medium)","Festive Box · फेस्टिव बॉक्स","gifts",999,"🎊",2,"— (pack fresh)","Mid-price festive box for offices & neighbours"],
+];
+/* ---- GAP FILL 3: masala blends, more mithai, sherbet bases,
+   salt-pepper basics and the festive dry-fruit gift tubs ---- */
+const EXTRA4 = [
+/* spices — blended masalas & the missing salt/pepper/chilli basics */
+["Chaat Masala","Chaat Masala · चाट मसाला","spices",150,"🍋",1,"12 months","Fruit-chaat & snack sprinkle; fast-moving small pack"],
+["Kitchen King Masala","Kitchen King · किचन किंग","spices",190,"🫙",1,"12 months","All-in-one sabzi masala; highest-volume blend"],
+["Pav Bhaji Masala","Pav Bhaji Masala · पाव भाजी","spices",170,"🍅",2,"12 months","Street-food blend; strong weekend demand"],
+["Sambhar Masala","Sambhar Masala · सांभर मसाला","spices",160,"🥣",2,"12 months","South-Indian staple for homes & tiffin services"],
+["Kashmiri Red Chillies (Whole)","Kashmiri Mirch · कश्मीरी मिर्च","spices",320,"🌶️",2,"12 months","Deep colour, mild heat — biryani & tandoori favourite"],
+["Kala Namak (Black Salt)","Kala Namak · काला नमक","spices",90,"⬛",1,"12 months","Chaat, raita & sherbet essential; cheap high-turnover"],
+["Amchur (Dry Mango Powder)","Amchur · अमचूर","spices",180,"🥭",1,"12 months","Sourness for chaat & sabzi; pairs with chaat masala"],
+["Safed Mirch (White Pepper)","Safed Mirch · सफेद मिर्च","spices",620,"⚪",3,"12 months","Premium mild pepper for soups & white gravies"],
+/* sweets — the mithai counter classics still missing */
+["Kaju Barfi","Kaju Barfi · काजू बर्फी","sweets",980,"🤍",2,"15–20 days","Cashew barfi squares; festive box staple"],
+["Gulab Jamun (Pack)","Gulab Jamun · गुलाब जामुन","sweets",340,"🟤",1,"15–20 days","Syrup-soaked classic; ready-to-eat pack"],
+["Rasgulla (Pack)","Rasgulla · रसगुल्ला","sweets",300,"⚪",1,"10–15 days","Spongy syrup sweet; light & universally liked"],
+/* pantry — summer sherbet bases */
+["Rose Syrup (Gulab Sharbat)","Gulab Sharbat · गुलाब शरबत","pantry",220,"🌹",2,"12 months","Milk-shake & rose-water base; summer bestseller"],
+["Khus Syrup (Vetiver Sharbat)","Khus Sharbat · खस शरबत","pantry",240,"🌿",2,"12 months","Cooling summer sherbet — pairs with rose syrup"],
+/* gifts — festive tubs & mini boxes between ₹500–1000 */
+["Diwali Dry Fruit Gift Tub","Diwali Tub · दीवाली टब","gifts",699,"🪔",2,"— (pack fresh)","Reusable tub of mixed dry fruits; bulk Diwali orders"],
+["Festive Chocolate & Nut Box","Choco-Nut Box · चॉक-नट बॉक्स","gifts",949,"🍫",2,"6 months","Half chocolates, half nuts — office gifting"],
+];
+/* ---- GAP FILL 4: street-snack classics, more mithai, dessert bases,
+   chocolate variety and the remaining gift tiers ---- */
+const EXTRA5 = [
+/* snacks */
+["Chana Jor Garam","Chana Jor Garam · चना जोर गरम","snacks",170,"🌶️",2,"3 months","Street-style flattened chana; add onion-lemon at counter"],
+/* sweets */
+["Kesar Peda","Kesar Peda · केसर पेड़ा","sweets",620,"🟡",2,"10–15 days","Saffron milk peda; puja boxes & festive gifting"],
+["Coconut Barfi","Nariyal Barfi · नारियल बर्फी","sweets",460,"🤍",1,"15–20 days","Coconut fudge square; pairs with coconut laddoo"],
+/* pantry */
+["Tahini (Sesame Paste)","Tahini · ताहिनी","pantry",520,"🥣",3,"9 months","Sesame paste for hummus & dressings; health-buyer item"],
+["Gond (Edible Gum)","Gond · गोंद","pantry",780,"🟠",3,"12 months","Raw edible gum; winter laddoo staple & high margin"],
+/* chocolate */
+["Chocolate Coated Pretzels","Choco Pretzels · चॉकलेट प्रेट्ज़ल","chocolate",460,"🥨",2,"6 months","Sweet-salty snack; strong with younger buyers"],
+["Assorted Chocolate Box","Assorted Chocolates · असॉर्टेड चॉकलेट","chocolate",1290,"🎁",3,"4–6 months","Mixed praline box; premium gifting & corporate"],
+["Dark Chocolate Bar 72%","Dark 72% Bar · डार्क चॉकलेट","chocolate",380,"🍫",2,"9 months","Single-origin style bar; everyday premium choco buyer"],
+/* gifts */
+["Housewarming Gift Hamper","Griha Pravesh Hamper · गृह प्रवेश हैम्पर","gifts",1399,"🏠",2,"— (pack fresh)","Nuts + sweets combo for housewarming visits"],
+["Corporate Diwali Gift Box","Corporate Diwali Box · कॉर्पोरेट दीवाली","gifts",2199,"🪔",3,"— (pack fresh)","Large branded Diwali box for bulk corporate orders"],
+];
+/* ---- GAP FILL 5: hot mithai, papad, sattu, floral waters,
+   seed kernels & the mini gift tier ---- */
+const EXTRA6 = [
+/* sweets */
+["Jalebi (Pack)","Jalebi · जलेबी","sweets",260,"🟠",1,"2–3 days","Fresh hot jalebi — morning counter traffic driver"],
+["Rasmalai (Pack)","Rasmalai · रसमलाई","sweets",420,"🤍",2,"5–7 days","Saffron milk-soaked discs; premium chilled counter"],
+/* pantry */
+["Papad (Urad)","Urad Papad · पापड़","pantry",180,"⚪",1,"9 months","Fried/roasted papad; every Indian meal add-on"],
+["Sattu (Roasted Gram Flour)","Sattu · सत्तू","pantry",190,"🟤",2,"6 months","Bihar-special protein flour; summer drink & litti"],
+["Rose Water","Gulab Jal · गुलाब जल","pantry",150,"🌹",2,"12 months","Dessert & puja essential; pairs with kewra"],
+["Kewra Water","Kewra Jal · केवड़ा जल","pantry",160,"🌿",2,"12 months","Biryani & dessert aroma; small bottle, high margin"],
+/* seeds — shelled kernels & the second magaj type */
+["Pumpkin Seed Kernels","Pumpkin Seeds Shelled · पम्पकिन गिरी","seeds",560,"💚",3,"6–9 months","Shelled green pepitas; premium salad & smoothie buyer"],
+["Sunflower Seed Kernels","Sunflower Seeds Shelled · सूरजमुखी गिरी","seeds",340,"🤍",2,"6 months","Ready-to-eat hearts; no shelling needed"],
+["Muskmelon Seeds (Magaj) Premium","Kharbooja Magaj · खरबूजा मगज","seeds",480,"🟡",3,"6 months","Hand-picked pale melon kernels for kheer & sweets"],
+/* gifts */
+["Mini Dry Fruit Gift Box 250g","Mini Gift Box · मिनी गिफ्ट बॉक्स","gifts",549,"🎀",1,"— (pack fresh)","Compact premium box; return gifts & office desks"],
+];
+/* ---- GAP FILL 6: pantry pulses/drinks, flavoured cashew grades,
+   fig candy and the fresh-tender-coconut drink ---- */
+const RESTORED = [
+["Cashews W180 King Size","Kaju W180 · काजू W180","nuts",920,"👑",3,"5–6 months","Extra-large king cashews; showpiece premium grade"],
+["Smoked Almonds","Smoked Badam · स्मोक्ड बादाम","snacks",660,"🔥",3,"4–6 months","Premium smoky flavour — party & bar snack"],
+];
+const EXTRA7 = [
+/* pantry — pulses & drinks */
+["Kala Chana (Black Chickpeas)","Kala Chana · काला चना","pantry",120,"⚫",1,"12 months","Protein-rich pulse; sprouting & vrat recipes"],
+["Rajma (Red Kidney Beans)","Rajma · राजमा","pantry",180,"🔴",1,"12 months","North-Indian staple; strong weekly repeat"],
+["Nariyal Pani (Tender Coconut)","Nariyal Pani · नारियल पानी","pantry",80,"🥥",2,"2–3 days","Fresh tender coconut; instant summer bestseller"],
+["Sattu Drink Mix (Namkeen)","Namkeen Sattu Mix · सत्तू ड्रिंक","pantry",220,"🥤",2,"6 months","Ready spiced sattu for the summer cooler; impulse buy"],
+/* nuts — grades & flavours */
+["Watermelon Seeds Kernels (Magaj Giri)","Magaj Giri · मगज गिरी","seeds",560,"🌰",2,"6 months","Shelled watermelon kernels — no shelling, kheer & sweets"],
+/* sweets */
+["Anjeer Dry Fruit Candy","Anjeer Candy · अंजीर कैंडी","sweets",640,"🟤",2,"20–25 days","Fig & nut candy discs; sugar-free-friendly gifting"],
+];
+RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED);
 export const LEVEL_TXT = {1:"⭐ Must-Have",2:"🔥 Popular",3:"💎 Premium / Exotic"};
 const CAT_IMG_POS = ["center","top","bottom","left","right"];
 
@@ -296,9 +424,18 @@ const CAT_IMG_POS = ["center","top","bottom","left","right"];
    category photo — all checked visually to match the product type. */
 const P = f => `assets/images/products/${f}`;
 export const PRODUCT_IMG_MAP = [
+  [["motichoor"], P("motichoor-laddoo.jpg")],
+  [["besan laddoo", "besan mewa"], P("besan-laddoo.jpg")],
+  [["energy laddoo", "til-mewa", "til mewa", "til laddoo"], P("til-laddoo.jpg")],
+  [["coconut dry fruit laddoo", "coconut laddoo"], P("coconut-laddoo.jpg")],
   [["gond ke laddoo", "gond laddoo"], P("gond-laddoo.jpg")],
   [["laddoo"], P("laddoo.jpg")],
+  [["kaju barfi", "cashew barfi"], P("kaju-barfi.jpg")],
+  [["kaju katli", "katli"], P("kaju-katli.jpg")],
+  [["anjeer barfi", "fig barfi"], P("anjeer-barfi.jpg")],
+  [["coconut barfi"], P("coconut-barfi.jpg")],
   [["barfi", "katli"], P("barfi.jpg")],
+  [["peanut chikki", "moongfali chikki"], P("chikki-peanut.jpg")],
   [["chikki", "gajak", "revdi"], P("chikki.jpg")],
   [["cinnamon", "cassia", "dalchini"], P("cinnamon-sticks.jpg")],
   [["black cardamom", "badi elaichi"], P("black-cardamom.jpg")],
@@ -306,12 +443,44 @@ export const PRODUCT_IMG_MAP = [
   [["cardamom", "elaichi"], P("cardamom.jpg")],
   [["star anise", "chakra phool"], P("star-anise.jpg")],
   [["bay leaves", "tej patta"], P("bay-leaves.jpg")],
+  [["red chilli powder", "lal mirch powder", "mirch powder", "kali mirch powder", "pepper powder", "turmeric powder", "haldi powder", "dhania powder", "coriander powder"], P("spice-powders.jpg")],
   [["black pepper cashew", "pepper cashew"], P("masala-cashews.jpg")],
   [["black pepper", "cloves", "clove"], P("whole-spices.jpg")],
+  [["choco coated date", "choco stuffed date", "chocolate stuffed date"], P("choco-date-bites.jpg")],
   [["stuffed"], P("stuffed-dates.jpg")],
-  [["chuara", "dry dates"], P("dry-dates.jpg")],
+  [["dry dates black", "chuara black"], P("dry-dates.jpg")],
+  [["chuara", "dry dates"], P("dates-chuara.jpg")],
   [["soan papdi"], P("soan-papdi.jpg")],
   [["jeera", "cumin", "ajwain", "caraway"], P("cumin-seeds.jpg")],
+  [["chana jor garam"], P("chana-jor-garam.jpg")],
+  [["kesar peda", "kesar peda"], P("kesar-peda.jpg")],
+  [["tahini"], P("tahini.jpg")],
+  [["gond ("], P("gond.jpg")],
+  [["pretzel"], P("chocolate-coated-pretzels.jpg")],
+  [["assorted chocolate"], P("assorted-chocolates.jpg")],
+  [["dark 72", "72%"], P("dark-chocolate-bar.jpg")],
+  [["housewarming", "griha pravesh"], P("wedding-hamper.jpg")],
+  [["corporate diwali"], P("diwali-hamper.jpg")],
+  [["jalebi"], P("jalebi.jpg")],
+  [["rasmalai"], P("rasmalai.jpg")],
+  [["papad"], P("papad.jpg")],
+  [["sattu drink", "namkeen sattu"], P("sattu-drink.jpg")],
+  [["sattu"], P("sattu.jpg")],
+  [["kewra"], P("kewra-water.jpg")],
+  [["rose water", "gulab jal"], P("rose-water.jpg")],
+  [["pumpkin seed kernel", "pumpkin seeds shelled", "pepita"], P("pumpkin-seed-kernels.jpg")],
+  [["sunflower seed kernel", "sunflower seeds shelled", "sunflower hearts"], P("sunflower-kernels.jpg")],
+  [["muskmelon seeds (magaj) premium", "kharbooja"], P("magaj-muskmelon.jpg")],
+  [["mini dry fruit gift box"], P("mini-gift-box.jpg")],
+  [["watermelon seed kernel", "magaj giri"], P("watermelon-seed-kernels.jpg")],
+  [["smoked almond"], P("smoked-almonds.jpg")],
+  [["kala chana", "black chickpea"], P("kala-chana.jpg")],
+  [["rajma", "kidney bean"], P("rajma.jpg")],
+  [["anjeer dry fruit candy", "fig candy"], P("fruit-fig-candy.jpg")],
+  [["nariyal pani", "tender coconut"], P("nariyal-pani.jpg")],
+  [["choco-coated cashew", "choco cashew"], P("choco-cashews.jpg")],
+  [["cashew w180", "kaju w180", "king size"], P("cashew-w180.jpg")],
+  [["kashmiri red chilli", "kashmiri mirch"], P("kashmiri-chillies.jpg")],
   [["red chill"], P("red-chillies.jpg")],
   [["ajwa", "safawi"], P("ajwa-dates.jpg")],
   [["dhaga mishri"], P("mishri.jpg")],
@@ -321,6 +490,8 @@ export const PRODUCT_IMG_MAP = [
   [["turmeric fingers", "haldi gattha", "dry ginger", "sonth"], P("turmeric-ginger.jpg")],
   [["medjool", "anbara"], P("medjool-dates.jpg")],
   [["sukkari", "zahidi", "barhi"], P("golden-dates.jpg")],
+  [["corporate dry fruit box", "corporate box"], P("gift-box-corporate.jpg")],
+  [["birthday"], P("birthday-hamper.jpg")],
   [["wedding", "corporate", "anniversary"], P("luxury-hamper.jpg")],
   [["ramadan", "eid"], P("dates-gift-box.jpg")],
   [["kimia", "mazafati"], P("soft-dates.jpg")],
@@ -328,8 +499,41 @@ export const PRODUCT_IMG_MAP = [
   [["fard", "khudri", "kabkab", "mabroom", "piarom"], P("dates-dark.jpg")],
   [["pitted seedless"], P("dates-pitted.jpg")],
   [["date powder"], P("date-powder.jpg")],
+  [["choco stuffed date", "chocolate stuffed date"], P("choco-date-bites.jpg")],
+  [["garam masala"], P("garam-masala.jpg")],
+  [["chaat masala", "kitchen king", "pav bhaji", "sambhar masala"], P("masala-blends.jpg")],
+  [["kala namak", "black salt"], P("black-salt.jpg")],
+  [["amchur", "mango powder"], P("amchur.jpg")],
+  [["white pepper", "safed mirch"], P("white-pepper.jpg")],
+  [["kasuri methi"], P("kasuri-methi.jpg")],
+  [["methi dana", "fenugreek seed"], "assets/images/categories/seeds.jpg"],
+  [["hing", "asafoetida"], P("hing.jpg")],
+  [["mustard seed", "rai ("], P("mustard-seeds.jpg")],
+  [["mishri saunf", "sugar-coated fennel", "sugar coated fennel"], P("choco-nuts.jpg")],
+  [["ajwain", "carom", "saunf", "fennel"], P("fennel-seeds.jpg")],
+  [["poha"], P("poha.jpg")],
+  [["sabudana", "tapioca"], P("sabudana.jpg")],
+  [["makhana flour", "makhana atta"], P("makhana-flour.jpg")],
+  [["date syrup", "khajoor syrup"], P("dates-syrup.jpg")],
+  [["gulkand"], P("gulkand.jpg")],
+  [["khus sharbat", "khus syrup", "vetiver"], P("khus-syrup.jpg")],
+  [["rose syrup", "gulab sharbat"], P("flavoured-water.jpg")],
+  [["kids mewa", "kids dry fruit", "children"], P("dry-fruit-powder.jpg")],
+  [["moong dal (salted)"], P("moong-dal-namkeen.jpg")],
+  [["moong dal", "masoor", "chana dal"], P("dals.jpg")],
+  [["chironji", "charoli"], P("chironji.jpg")],
+  [["gulab jamun"], P("gulab-jamun.jpg")],
+  [["rasgulla"], P("rasgulla.jpg")],
+  [["shakarpara"], P("shakarpara.jpg")],
+  [["gond pak"], P("gond-pak.jpg")],
+  [["balushahi", "kalakand"], "assets/images/categories/sweets.jpg"],
+  [["rock sugar", "mishri"], P("mishri.jpg")],
+  [["diwali dry fruit gift tub", "gift tub"], P("dry-fruit-box.jpg")],
   [["diwali", "mithaas"], P("diwali-hamper.jpg")],
   [["celebration box", "berry blast"], P("chocolate-gift-box.jpg")],
+  [["festive chocolate", "choco-nut box"], P("chocolate-gift-box.jpg")],
+  [["festive dry fruit box", "festive box"], P("diwali-hamper.jpg")],
+  [["corporate gift hamper"], P("gift-box-corporate.jpg")],
   [["dry fruit box"], P("dry-fruit-box.jpg")],
   [["pineapple"], P("dried-pineapple.jpg")],
   [["papaya"], P("dried-papaya.jpg")],
@@ -370,15 +574,21 @@ export const PRODUCT_IMG_MAP = [
   [["hot chocolate", "drinking chocolate"], P("hot-chocolate.jpg")],
   [["dark chocolate"], P("dark-chocolate.jpg")],
   [["truffle", "praline", "centre-filled", "center-filled", "fudge"], P("truffles.jpg")],
-  [["cocoa", "choco chips", "callets", "cacao nibs", "compound chocolate"], P("cocoa-baking.jpg")],
+  [["cacao nibs"], P("cacao-nibs.jpg")],
+  [["cocoa", "choco chips", "callets", "compound chocolate"], P("cocoa-baking.jpg")],
   [["wafer"], P("wafer-sticks.jpg")],
   [["mini chocolate", "coins", "gems", "imported chocolate"], P("mini-chocolates.jpg")],
   [["chocolate sauce", "sauce"], P("chocolate-sauce.jpg")],
   [["milk chocolate", "white chocolate", "ruby chocolate"], P("milk-chocolate.jpg")],
   [["chocolate", "choco", "cacao", "wafer"], "assets/images/categories/chocolate.jpg"],
-  [["hazelnut", "macadamia", "pecan", "brazil", "chilgoza", "pine nut"], P("exotic-nuts.jpg")],
+  [["hazelnut"], P("hazelnuts.jpg")],
+  [["macadamia"], P("macadamia.jpg")],
+  [["pecan"], P("pecans.jpg")],
+  [["chilgoza", "pine nut"], P("pine-nuts.jpg")],
+  [["brazil nut"], P("brazil-nuts.jpg")],
   [["badam milk", "badam doodh", "milk mix"], P("badam-milk.jpg")],
-  [["almond", "badam", "mamra", "gurbandi"], P("almonds.jpg")],
+  [["mamra"], P("mamra-almonds.jpg")],
+  [["almond", "badam", "gurbandi"], P("almonds.jpg")],
   [["pumpkin seed"], P("pumpkin-seeds.jpg")],
   [["chia"], P("chia-seeds.jpg")],
   [["sunflower"], P("sunflower-seeds.jpg")],
@@ -399,22 +609,30 @@ export const PRODUCT_IMG_MAP = [
   [["jaggery", "gud powder", "coconut sugar"], P("jaggery.jpg")],
   [["pink salt", "sendha"], P("pink-salt.jpg")],
   [["singhara", "water chestnut"], P("singhara.jpg")],
-  [["cranberr", "blueberr", "raspberr", "blackberr", "goji", "strawberr"], P("berries-mix.jpg")],
+  [["cranberr"], P("cranberries.jpg")],
+  [["blueberr"], P("blueberries.jpg")],
+  [["goji"], P("goji-berries.jpg")],
+  [["raspberr", "blackberr", "strawberr"], P("berries-mix.jpg")],
   [["mango"], P("dried-mango.jpg")],
   [["kiwi"], P("dried-kiwi.jpg")],
   [["tutti", "dried banana", "apple"], P("dried-fruits.jpg")],
   [["amla"], P("amla-candy.jpg")],
+  [["berry trail"], P("trail-mix.jpg")],
   [["blackcurrant", "mulberr", "guava", "berry", "berries"], "assets/images/categories/berries.jpg"],
   [["saffron", "kesar"], P("saffron.jpg")],
   [["green tea", "tea leaves", "tea"], P("green-tea.jpg")],
   [["rolled oats", "oats"], P("rolled-oats.jpg")],
   [["granola", "cereal", "protein bar"], P("granola.jpg")],
   [["trail"], P("trail-mix.jpg")],
+  [["masala peanut", "masala moongfali"], P("masala-peanuts.jpg")],
   [["peanut", "moongphali"], P("peanuts.jpg")],
   [["chana"], P("roasted-chana.jpg")],
   [["banana chips"], P("banana-chips.jpg")],
   [["khakhra"], P("khakhra.jpg")],
   [["cookie"], P("cookies.jpg")],
+  [["bhujia", "sev"], P("bhujia.jpg")],
+  [["bhel"], P("bhel-mix.jpg")],
+  [["chivda"], P("namkeen.jpg")],
   [["mixture", "namkeen", "chips", "puffs"], P("namkeen.jpg")],
 ];
 export function productImageFor(name, cat){

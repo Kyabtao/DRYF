@@ -1,9 +1,9 @@
-# DRYF — Full Product List (254 products)
+# DRYF — Full Product List (332 products)
 
 Auto-generated from `assets/js/data/products.js` — run `npm run docs:products` to refresh.
 Prices are indicative demo prices per 500g (gift hampers per box). Product photos: verified local photos in assets/images/products/ and assets/images/categories/ (see PRODUCT_IMG_MAP in the data file) - no external stock URLs.
 
-## 🌰 Dry Fruits & Nuts —  (30)
+## 🌰 Dry Fruits & Nuts —  (31)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -26,17 +26,18 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 17 | 🌲 Pine Nuts (Chilgoza) | Chilgoza · चिलगोज़ा | ₹2900 | 💎 Premium | 3–4 months |
 | 18 | 🥧 Pecan Nuts | Pecan · पेकन | ₹1250 | 💎 Premium | 6 months |
 | 19 | 🌎 Brazil Nuts | Brazil Nut · ब्राज़ील नट | ₹1150 | 💎 Premium | 4–6 months |
-| 20 | 👑 Cashews W180 King Size | Kaju W180 · काजू W180 | ₹920 | 💎 Premium | 5–6 months |
-| 21 | 🔪 Almond Slices (Badam Katran) | Badam Katran · बादाम कतरन | ₹680 | 🔥 Popular | 4–6 months |
-| 22 | 🥜 Roasted Peanuts | Bhuni Moongphali · भुनी मूँगफली | ₹130 | ⭐ Must-Have | 3–4 months |
-| 23 | 🌰 Gurbandi Almonds | Gurbandi Badam · गुरबंदी बादाम | ₹540 | 🔥 Popular | 6–9 months |
-| 24 | ⚪ Blanched Almonds (Skinless) | Bina Chilka Badam · बिना छिलका बादाम | ₹700 | 🔥 Popular | 4–6 months |
-| 25 | 💚 California Pistachios Jumbo | California Pista · कैलिफ़ोर्निया पिस्ता | ₹760 | 🔥 Popular | 6 months |
-| 26 | 🧠 Kashmiri Mamra Walnut Kernels | Kashmiri Akhrot · कश्मीरी अखरोट | ₹980 | 💎 Premium | 4–6 months |
-| 27 | 🌰 Water Chestnut Dry (Singhara) | Singhara · सिंघाड़ा | ₹320 | 🔥 Popular | 6 months |
-| 28 | 🥜 Raw Peanut Kernels | Kachhi Moongphali Dana · कच्ची मूँगफली | ₹110 | ⭐ Must-Have | 3–4 months |
-| 29 | 🥜 Cashew LWP (Broken) | Kaju LWP · काजू एलडब्ल्यूपी | ₹460 | 🔥 Popular | 5–6 months |
-| 30 | 🥜 Roasted Salted Cashews | Bhuna Kaju · भुना काजू | ₹720 | 🔥 Popular | 4 months |
+| 20 | 🔪 Almond Slices (Badam Katran) | Badam Katran · बादाम कतरन | ₹680 | 🔥 Popular | 4–6 months |
+| 21 | 🥜 Roasted Peanuts | Bhuni Moongphali · भुनी मूँगफली | ₹130 | ⭐ Must-Have | 3–4 months |
+| 22 | 🌰 Gurbandi Almonds | Gurbandi Badam · गुरबंदी बादाम | ₹540 | 🔥 Popular | 6–9 months |
+| 23 | ⚪ Blanched Almonds (Skinless) | Bina Chilka Badam · बिना छिलका बादाम | ₹700 | 🔥 Popular | 4–6 months |
+| 24 | 💚 California Pistachios Jumbo | California Pista · कैलिफ़ोर्निया पिस्ता | ₹760 | 🔥 Popular | 6 months |
+| 25 | 🧠 Kashmiri Mamra Walnut Kernels | Kashmiri Akhrot · कश्मीरी अखरोट | ₹980 | 💎 Premium | 4–6 months |
+| 26 | 🌰 Water Chestnut Dry (Singhara) | Singhara · सिंघाड़ा | ₹320 | 🔥 Popular | 6 months |
+| 27 | 🥜 Raw Peanut Kernels | Kachhi Moongphali Dana · कच्ची मूँगफली | ₹110 | ⭐ Must-Have | 3–4 months |
+| 28 | 🥜 Cashew LWP (Broken) | Kaju LWP · काजू एलडब्ल्यूपी | ₹460 | 🔥 Popular | 5–6 months |
+| 29 | 🥜 Roasted Salted Cashews | Bhuna Kaju · भुना काजू | ₹720 | 🔥 Popular | 4 months |
+| 30 | 🟤 Chironji (Charoli) | Chironji · चिरोंजी | ₹1400 | 💎 Premium | 6 months |
+| 31 | 👑 Cashews W180 King Size | Kaju W180 · काजू W180 | ₹920 | 💎 Premium | 5–6 months |
 
 ## 🌴 Dates & Khajoor — खजूर (20)
 
@@ -99,7 +100,7 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 30 | 🍈 Turkish Fig String (Anjeer Mala) | Anjeer Mala · अंजीर माला | ₹920 | 💎 Premium | 4–6 months |
 | 31 | 🍑 Apricot Kernels (Khubani Giri) | Khubani Giri · खुबानी गिरी | ₹640 | 💎 Premium | 6 months |
 
-## 🌻 Seeds & Makhana —  (29)
+## 🌻 Seeds & Makhana —  (33)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -132,8 +133,12 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 27 | 🌿 Asafoetida Seeds / Coriander Seeds | Sabut Dhania · साबुत धनिया | ₹130 | ⭐ Must-Have | 9 months |
 | 28 | 🌿 Fennel Seeds (Saunf) | Saunf · सौंफ़ | ₹220 | ⭐ Must-Have | 9 months |
 | 29 | 🍬 Sugar-Coated Fennel (Mishri Saunf) | Mishri Saunf · मिश्री सौंफ़ | ₹190 | ⭐ Must-Have | 6 months |
+| 30 | 💚 Pumpkin Seed Kernels | Pumpkin Seeds Shelled · पम्पकिन गिरी | ₹560 | 💎 Premium | 6–9 months |
+| 31 | 🤍 Sunflower Seed Kernels | Sunflower Seeds Shelled · सूरजमुखी गिरी | ₹340 | 🔥 Popular | 6 months |
+| 32 | 🟡 Muskmelon Seeds (Magaj) Premium | Kharbooja Magaj · खरबूजा मगज | ₹480 | 💎 Premium | 6 months |
+| 33 | 🌰 Watermelon Seeds Kernels (Magaj Giri) | Magaj Giri · मगज गिरी | ₹560 | 🔥 Popular | 6 months |
 
-## 🍫 Chocolates —  (37)
+## 🍫 Chocolates —  (40)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -174,46 +179,57 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 35 | 🍮 Butterscotch Crunch Nuts | Butterscotch Nuts · बटरस्कॉच नट्स | ₹340 | 🔥 Popular | 9 months |
 | 36 | 🎁 Imported Chocolate Gift Pack | Imported Choco Pack · इम्पोर्टेड चॉकलेट पैक | ₹999 | 💎 Premium | 9 months |
 | 37 | 🍫 Chocolate Fudge (Homestyle) | Choco Fudge · चॉकलेट फ़ज | ₹380 | 🔥 Popular | 3 months |
+| 38 | 🥨 Chocolate Coated Pretzels | Choco Pretzels · चॉकलेट प्रेट्ज़ल | ₹460 | 🔥 Popular | 6 months |
+| 39 | 🎁 Assorted Chocolate Box | Assorted Chocolates · असॉर्टेड चॉकलेट | ₹1290 | 💎 Premium | 4–6 months |
+| 40 | 🍫 Dark Chocolate Bar 72% | Dark 72% Bar · डार्क चॉकलेट | ₹380 | 🔥 Popular | 9 months |
 
-## 🔥 Roasted & Masala Snacks —  (33)
+## 🔥 Roasted & Masala Snacks —  (41)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
 | 1 | 🔥 Peri Peri Almonds | Peri Peri Badam · पेरी पेरी बादाम | ₹640 | 🔥 Popular | 4–6 months |
-| 2 | 🔥 Smoked Almonds | Smoked Badam · स्मोक्ड बादाम | ₹660 | 💎 Premium | 4–6 months |
-| 3 | 🌶️ Masala Cashews | Masala Kaju · मसाला काजू | ₹690 | ⭐ Must-Have | 4–6 months |
-| 4 | 🌶️ Black Pepper Cashews | Kali Mirch Kaju · काली मिर्च काजू | ₹690 | 🔥 Popular | 4–6 months |
-| 5 | 🍿 Roasted Salted Makhana | Namkeen Makhana · मखाना | ₹290 | ⭐ Must-Have | 3–4 months |
-| 6 | 🍿 Peri Peri Makhana | Peri Peri Makhana · मखाना | ₹300 | 🔥 Popular | 3–4 months |
-| 7 | 🧀 Cheese / Tangy Makhana | Cheese Makhana · मखाना | ₹310 | 🔥 Popular | 3–4 months |
-| 8 | 🥾 Classic Trail Mix | Trail Mix · ट्रेल मिक्स | ₹480 | ⭐ Must-Have | 4–6 months |
-| 9 | 🫐 Berry Trail Mix | Berry Mix · बेरी मिक्स | ₹560 | 🔥 Popular | 4–6 months |
-| 10 | 🙏 Panchmeva Mix | Panchmeva · पंचमेवा | ₹520 | ⭐ Must-Have | 6 months |
-| 11 | 🥣 Daily Dry Fruit Mix | Roz ka Mix · डेली मिक्स | ₹450 | ⭐ Must-Have | 4–6 months |
-| 12 | 🍯 Honey Roasted Nuts | Shahad Nuts · हनी नट्स | ₹580 | 💎 Premium | 4 months |
-| 13 | 🌶️ Spicy Trail Mix (Indian Masala) | Masala Trail Mix · मसाला मिक्स | ₹460 | 🔥 Popular | 4 months |
-| 14 | 💪 Protein Seed & Nut Mix | Protein Mix · प्रोटीन मिक्स | ₹540 | 🔥 Popular | 4 months |
-| 15 | 🍌 Banana Chips | Kele ke Chips · केले के चिप्स | ₹180 | ⭐ Must-Have | 2–3 months |
-| 16 | 🫘 Roasted Chana (With Skin) | Bhuna Chana · भुना चना | ₹150 | ⭐ Must-Have | 3 months |
-| 17 | 🌶️ Masala Peanuts | Masala Moongphali · मसाला मूँगफली | ₹160 | ⭐ Must-Have | 3 months |
-| 18 | 💪 Roasted Soya Nuts | Soya Nuts · सोया नट्स | ₹170 | 🔥 Popular | 4 months |
-| 19 | 🍮 Caramel Makhana (Sweet) | Caramel Makhana · कैरामल मखाना | ₹320 | 🔥 Popular | 3 months |
-| 20 | 🍫 Granola Bars (Box of 6) | Granola Bar · ग्रेनोला बार | ₹299 | 🔥 Popular | 6 months |
-| 21 | 🏋️ Protein Bars (Box of 6) | Protein Bar · प्रोटीन बार | ₹499 | 🔥 Popular | 6 months |
-| 22 | 🥗 Diet Mixture Namkeen | Diet Mixture · डाइट मिक्सचर | ₹220 | ⭐ Must-Have | 2–3 months |
-| 23 | 👑 Navratan Mixture | Navratan Mix · नवरत्न मिक्स | ₹240 | 🔥 Popular | 2–3 months |
-| 24 | 🌽 Cornflakes Mixture | Cornflakes Mix · कॉर्नफ़्लेक्स मिक्स | ₹210 | 🔥 Popular | 2–3 months |
-| 25 | 🧅 Cream & Onion Makhana | Cream Onion Makhana · क्रीम प्याज़ मखाना | ₹315 | 🔥 Popular | 3–4 months |
-| 26 | 🌾 Jowar Puffs (Masala) | Jowar Puffs · ज्वार पफ़्स | ₹120 | 🔥 Popular | 3 months |
-| 27 | 🍘 Ragi Chips | Ragi Chips · रागी चिप्स | ₹140 | 🔥 Popular | 3 months |
-| 28 | 💪 Quinoa Puffs | Quinoa Puffs · क्विनोआ पफ़्स | ₹180 | 💎 Premium | 3 months |
-| 29 | 🍯 Roasted Makhana Sweet (Jaggery) | Gud Makhana · गुड़ मखाना | ₹305 | 🔥 Popular | 3 months |
-| 30 | 🍪 Dry Fruit Cookies | Mewa Cookies · मेवा कुकीज़ | ₹260 | 🔥 Popular | 3 months |
-| 31 | 🫓 Multigrain Khakhra | Khakhra · खाखरा | ₹110 | ⭐ Must-Have | 3 months |
-| 32 | 💪 Soya Chips | Soya Chips · सोया चिप्स | ₹130 | 🔥 Popular | 3 months |
-| 33 | 🫘 Roasted Chana Jor | Chana Jor · चना जोर | ₹150 | ⭐ Must-Have | 3 months |
+| 2 | 🌶️ Masala Cashews | Masala Kaju · मसाला काजू | ₹690 | ⭐ Must-Have | 4–6 months |
+| 3 | 🌶️ Black Pepper Cashews | Kali Mirch Kaju · काली मिर्च काजू | ₹690 | 🔥 Popular | 4–6 months |
+| 4 | 🍿 Roasted Salted Makhana | Namkeen Makhana · मखाना | ₹290 | ⭐ Must-Have | 3–4 months |
+| 5 | 🍿 Peri Peri Makhana | Peri Peri Makhana · मखाना | ₹300 | 🔥 Popular | 3–4 months |
+| 6 | 🧀 Cheese / Tangy Makhana | Cheese Makhana · मखाना | ₹310 | 🔥 Popular | 3–4 months |
+| 7 | 🥾 Classic Trail Mix | Trail Mix · ट्रेल मिक्स | ₹480 | ⭐ Must-Have | 4–6 months |
+| 8 | 🫐 Berry Trail Mix | Berry Mix · बेरी मिक्स | ₹560 | 🔥 Popular | 4–6 months |
+| 9 | 🙏 Panchmeva Mix | Panchmeva · पंचमेवा | ₹520 | ⭐ Must-Have | 6 months |
+| 10 | 🥣 Daily Dry Fruit Mix | Roz ka Mix · डेली मिक्स | ₹450 | ⭐ Must-Have | 4–6 months |
+| 11 | 🍯 Honey Roasted Nuts | Shahad Nuts · हनी नट्स | ₹580 | 💎 Premium | 4 months |
+| 12 | 🌶️ Spicy Trail Mix (Indian Masala) | Masala Trail Mix · मसाला मिक्स | ₹460 | 🔥 Popular | 4 months |
+| 13 | 💪 Protein Seed & Nut Mix | Protein Mix · प्रोटीन मिक्स | ₹540 | 🔥 Popular | 4 months |
+| 14 | 🍌 Banana Chips | Kele ke Chips · केले के चिप्स | ₹180 | ⭐ Must-Have | 2–3 months |
+| 15 | 🫘 Roasted Chana (With Skin) | Bhuna Chana · भुना चना | ₹150 | ⭐ Must-Have | 3 months |
+| 16 | 🌶️ Masala Peanuts | Masala Moongphali · मसाला मूँगफली | ₹160 | ⭐ Must-Have | 3 months |
+| 17 | 💪 Roasted Soya Nuts | Soya Nuts · सोया नट्स | ₹170 | 🔥 Popular | 4 months |
+| 18 | 🍮 Caramel Makhana (Sweet) | Caramel Makhana · कैरामल मखाना | ₹320 | 🔥 Popular | 3 months |
+| 19 | 🍫 Granola Bars (Box of 6) | Granola Bar · ग्रेनोला बार | ₹299 | 🔥 Popular | 6 months |
+| 20 | 🏋️ Protein Bars (Box of 6) | Protein Bar · प्रोटीन बार | ₹499 | 🔥 Popular | 6 months |
+| 21 | 🥗 Diet Mixture Namkeen | Diet Mixture · डाइट मिक्सचर | ₹220 | ⭐ Must-Have | 2–3 months |
+| 22 | 👑 Navratan Mixture | Navratan Mix · नवरत्न मिक्स | ₹240 | 🔥 Popular | 2–3 months |
+| 23 | 🌽 Cornflakes Mixture | Cornflakes Mix · कॉर्नफ़्लेक्स मिक्स | ₹210 | 🔥 Popular | 2–3 months |
+| 24 | 🧅 Cream & Onion Makhana | Cream Onion Makhana · क्रीम प्याज़ मखाना | ₹315 | 🔥 Popular | 3–4 months |
+| 25 | 🌾 Jowar Puffs (Masala) | Jowar Puffs · ज्वार पफ़्स | ₹120 | 🔥 Popular | 3 months |
+| 26 | 🍘 Ragi Chips | Ragi Chips · रागी चिप्स | ₹140 | 🔥 Popular | 3 months |
+| 27 | 💪 Quinoa Puffs | Quinoa Puffs · क्विनोआ पफ़्स | ₹180 | 💎 Premium | 3 months |
+| 28 | 🍯 Roasted Makhana Sweet (Jaggery) | Gud Makhana · गुड़ मखाना | ₹305 | 🔥 Popular | 3 months |
+| 29 | 🍪 Dry Fruit Cookies | Mewa Cookies · मेवा कुकीज़ | ₹260 | 🔥 Popular | 3 months |
+| 30 | 🫓 Multigrain Khakhra | Khakhra · खाखरा | ₹110 | ⭐ Must-Have | 3 months |
+| 31 | 💪 Soya Chips | Soya Chips · सोया चिप्स | ₹130 | 🔥 Popular | 3 months |
+| 32 | 🫘 Roasted Chana Jor | Chana Jor · चना जोर | ₹150 | ⭐ Must-Have | 3 months |
+| 33 | 🍜 Sev Bhujia | Sev Bhujia · सेव भुजिया | ₹180 | ⭐ Must-Have | 3 months |
+| 34 | 🟡 Moong Dal (Salted) | Namkeen Moong Dal · मूंग दाल | ₹200 | ⭐ Must-Have | 3 months |
+| 35 | 🥔 Aloo Bhujia | Aloo Bhujia · आलू भुजिया | ₹170 | ⭐ Must-Have | 3 months |
+| 36 | 🥗 Bhel Mix | Bhel Mix · भेल मिक्स | ₹190 | 🔥 Popular | 3 months |
+| 37 | 🍋 Khatta Meetha Mixture | Khatta Meetha · खट्टा मीठा | ₹200 | 🔥 Popular | 3 months |
+| 38 | 🌀 Masala Chana Jor | Masala Chana Jor · मसाला चना जोर | ₹160 | 🔥 Popular | 3 months |
+| 39 | 🌽 Cornflakes Chivda | Cornflakes Chivda · कॉर्नफ्लेक्स चिवड़ा | ₹180 | 🔥 Popular | 3 months |
+| 40 | 🌶️ Chana Jor Garam | Chana Jor Garam · चना जोर गरम | ₹170 | 🔥 Popular | 3 months |
+| 41 | 🔥 Smoked Almonds | Smoked Badam · स्मोक्ड बादाम | ₹660 | 💎 Premium | 4–6 months |
 
-## 🎁 Gift Hampers & Combos —  (20)
+## 🎁 Gift Hampers & Combos —  (27)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -237,8 +253,15 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 18 | 💐 Get Well Soon Hamper | Get Well Hamper · गेट वेल सून हैम्पर | ₹1199 | 🔥 Popular | — (pack fresh) |
 | 19 | 🙏 Thank You Mini Gift Box | Thank You Box · थैंक यू बॉक्स | ₹499 | ⭐ Must-Have | — (pack fresh) |
 | 20 | 🪔 Diwali Laxmi Puja Dry Fruit Box | Diwali Puja Box · दीवाली पूजा बॉक्स | ₹799 | ⭐ Must-Have | — (pack fresh) |
+| 21 | 💼 Corporate Dry Fruit Box | Corporate Box · कॉर्पोरेट बॉक्स | ₹1899 | 💎 Premium | — (pack fresh) |
+| 22 | 🎊 Festive Dry Fruit Box (Medium) | Festive Box · फेस्टिव बॉक्स | ₹999 | 🔥 Popular | — (pack fresh) |
+| 23 | 🪔 Diwali Dry Fruit Gift Tub | Diwali Tub · दीवाली टब | ₹699 | 🔥 Popular | — (pack fresh) |
+| 24 | 🍫 Festive Chocolate & Nut Box | Choco-Nut Box · चॉक-नट बॉक्स | ₹949 | 🔥 Popular | 6 months |
+| 25 | 🏠 Housewarming Gift Hamper | Griha Pravesh Hamper · गृह प्रवेश हैम्पर | ₹1399 | 🔥 Popular | — (pack fresh) |
+| 26 | 🪔 Corporate Diwali Gift Box | Corporate Diwali Box · कॉर्पोरेट दीवाली | ₹2199 | 💎 Premium | — (pack fresh) |
+| 27 | 🎀 Mini Dry Fruit Gift Box 250g | Mini Gift Box · मिनी गिफ्ट बॉक्स | ₹549 | ⭐ Must-Have | — (pack fresh) |
 
-## 🍬 Indian Sweets & Traditional — भारतीय मिठास (18)
+## 🍬 Indian Sweets & Traditional — भारतीय मिठास (33)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -260,8 +283,23 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 16 | ❄️ Gond Pak (Winter) | Gond Pak · गोंद पाक | ₹520 | 🔥 Popular | 1 month |
 | 17 | 🔶 Shakarpara (Mewa) | Shakarpara · शकरपारा | ₹180 | ⭐ Must-Have | 1–2 months |
 | 18 | 🍡 Panjeeri Laddoo | Panjeeri Laddoo · पंजीरी लड्डू | ₹460 | 🔥 Popular | 1 month |
+| 19 | 💜 Anjeer Barfi (No Sugar) | Anjeer Barfi · अंजीर बर्फी | ₹890 | 💎 Premium | 15–20 days |
+| 20 | 🟡 Besan Laddoo | Besan Laddoo · बेसन लड्डू | ₹420 | ⭐ Must-Have | 20–25 days |
+| 21 | 🟠 Motichoor Laddoo | Motichoor Laddoo · मोतीचूर लड्डू | ₹460 | ⭐ Must-Have | 10–15 days |
+| 22 | 🥜 Dry Fruit Chikki (Mixed) | Mixed Chikki · ड्राई फ्रूट चिक्की | ₹480 | 🔥 Popular | 20–25 days |
+| 23 | 🍩 Balushahi | Balushahi · बालूशाही | ₹380 | 🔥 Popular | 10–15 days |
+| 24 | 🤍 Kalakand | Kalakand · कलाकंद | ₹520 | 🔥 Popular | 5–7 days |
+| 25 | 🍫 Choco Coated Dates | Choco Dates · चॉकलेट खजूर | ₹740 | 💎 Premium | 20–25 days |
+| 26 | 🤍 Kaju Barfi | Kaju Barfi · काजू बर्फी | ₹980 | 🔥 Popular | 15–20 days |
+| 27 | 🟤 Gulab Jamun (Pack) | Gulab Jamun · गुलाब जामुन | ₹340 | ⭐ Must-Have | 15–20 days |
+| 28 | ⚪ Rasgulla (Pack) | Rasgulla · रसगुल्ला | ₹300 | ⭐ Must-Have | 10–15 days |
+| 29 | 🟡 Kesar Peda | Kesar Peda · केसर पेड़ा | ₹620 | 🔥 Popular | 10–15 days |
+| 30 | 🤍 Coconut Barfi | Nariyal Barfi · नारियल बर्फी | ₹460 | ⭐ Must-Have | 15–20 days |
+| 31 | 🟠 Jalebi (Pack) | Jalebi · जलेबी | ₹260 | ⭐ Must-Have | 2–3 days |
+| 32 | 🤍 Rasmalai (Pack) | Rasmalai · रसमलाई | ₹420 | 🔥 Popular | 5–7 days |
+| 33 | 🟤 Anjeer Dry Fruit Candy | Anjeer Candy · अंजीर कैंडी | ₹640 | 🔥 Popular | 20–25 days |
 
-## 🍯 Health Pantry & More — हेल्थ पैंट्री (20)
+## 🍯 Health Pantry & More — हेल्थ पैंट्री (41)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -285,8 +323,29 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 18 | 🌿 Triphala Powder | Triphala · त्रिफला | ₹180 | ⭐ Must-Have | 12 months |
 | 19 | 🍵 Green Tea Leaves (Whole Leaf) | Green Tea · ग्रीन टी | ₹340 | ⭐ Must-Have | 12 months |
 | 20 | 🌿 Dried Mint Leaves (Pudina) | Sukha Pudina · सूखा पुदीना | ₹120 | 🔥 Popular | 6 months |
+| 21 | 💠 Rock Sugar (Mishri) | Mishri · मिश्री | ₹140 | ⭐ Must-Have | 12 months |
+| 22 | 🟡 Moong Dal (Split) | Dhuli Moong Dal · मूंग दाल | ₹180 | ⭐ Must-Have | 12 months |
+| 23 | 🟠 Masoor Dal (Split) | Masoor Dal · मसूर दाल | ₹150 | ⭐ Must-Have | 12 months |
+| 24 | 🟤 Chana Dal | Chana Dal · चना दाल | ₹140 | ⭐ Must-Have | 12 months |
+| 25 | ⚪ Thick Poha | Poha · पोहा | ₹90 | ⭐ Must-Have | 6 months |
+| 26 | ⚪ Sabudana | Sabudana · साबूदाना | ₹160 | ⭐ Must-Have | 12 months |
+| 27 | 🤍 Makhana Flour (Fox Nut) | Makhana Atta · मखाना आटा | ₹520 | 🔥 Popular | 6 months |
+| 28 | 🍯 Date Syrup | Khajoor Syrup · खजूर सिरप | ₹380 | 🔥 Popular | 9 months |
+| 29 | 🌹 Gulkand (Rose Petal Preserve) | Gulkand · गुलकंद | ₹260 | 🔥 Popular | 9 months |
+| 30 | 🌹 Rose Syrup (Gulab Sharbat) | Gulab Sharbat · गुलाब शरबत | ₹220 | 🔥 Popular | 12 months |
+| 31 | 🌿 Khus Syrup (Vetiver Sharbat) | Khus Sharbat · खस शरबत | ₹240 | 🔥 Popular | 12 months |
+| 32 | 🥣 Tahini (Sesame Paste) | Tahini · ताहिनी | ₹520 | 💎 Premium | 9 months |
+| 33 | 🟠 Gond (Edible Gum) | Gond · गोंद | ₹780 | 💎 Premium | 12 months |
+| 34 | ⚪ Papad (Urad) | Urad Papad · पापड़ | ₹180 | ⭐ Must-Have | 9 months |
+| 35 | 🟤 Sattu (Roasted Gram Flour) | Sattu · सत्तू | ₹190 | 🔥 Popular | 6 months |
+| 36 | 🌹 Rose Water | Gulab Jal · गुलाब जल | ₹150 | 🔥 Popular | 12 months |
+| 37 | 🌿 Kewra Water | Kewra Jal · केवड़ा जल | ₹160 | 🔥 Popular | 12 months |
+| 38 | ⚫ Kala Chana (Black Chickpeas) | Kala Chana · काला चना | ₹120 | ⭐ Must-Have | 12 months |
+| 39 | 🔴 Rajma (Red Kidney Beans) | Rajma · राजमा | ₹180 | ⭐ Must-Have | 12 months |
+| 40 | 🥥 Nariyal Pani (Tender Coconut) | Nariyal Pani · नारियल पानी | ₹80 | 🔥 Popular | 2–3 days |
+| 41 | 🥤 Sattu Drink Mix (Namkeen) | Namkeen Sattu Mix · सत्तू ड्रिंक | ₹220 | 🔥 Popular | 6 months |
 
-## 🌶️ Whole Spices & Masalas — साबुत मसाले (16)
+## 🌶️ Whole Spices & Masalas — साबुत मसाले (35)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -306,3 +365,22 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 14 | 🌾 Cumin Seeds (Jeera) | Jeera · जीरा | ₹420 | ⭐ Must-Have | 12 months |
 | 15 | 🌾 Shahi Jeera (Black Cumin) | Shahi Jeera · शाही जीरा | ₹680 | 🔥 Popular | 12 months |
 | 16 | 🌿 Caraway / Ajwain | Ajwain · अजवाइन | ₹240 | ⭐ Must-Have | 12 months |
+| 17 | 🟡 Turmeric Powder (Haldi) | Haldi Powder · हल्दी पाउडर | ₹120 | ⭐ Must-Have | 12 months |
+| 18 | 🌶️ Red Chilli Powder (Lal Mirch) | Lal Mirch Powder · लाल मिर्च | ₹180 | ⭐ Must-Have | 12 months |
+| 19 | 🟤 Coriander Powder (Dhania) | Dhania Powder · धनिया पाउडर | ₹110 | ⭐ Must-Have | 12 months |
+| 20 | 🫙 Garam Masala | Garam Masala · गरम मसाला | ₹260 | ⭐ Must-Have | 12 months |
+| 21 | 🍃 Kasuri Methi (Dried Fenugreek) | Kasuri Methi · कसूरी मेथी | ₹140 | ⭐ Must-Have | 12 months |
+| 22 | 🟠 Hing (Asafoetida) | Hing · हींग | ₹420 | 🔥 Popular | 12 months |
+| 23 | 🟤 Rai (Mustard Seeds) | Rai · राई | ₹80 | ⭐ Must-Have | 12 months |
+| 24 | 🌾 Methi Dana (Fenugreek Seeds) | Methi Dana · मेथी दाना | ₹90 | ⭐ Must-Have | 12 months |
+| 25 | 🌿 Ajwain (Carom Seeds) | Ajwain · अजवाइन | ₹110 | ⭐ Must-Have | 12 months |
+| 26 | 🌱 Saunf (Fennel Seeds) | Saunf · सौंफ | ₹130 | ⭐ Must-Have | 12 months |
+| 27 | ⚫ Kali Mirch Powder (Black Pepper) | Kali Mirch Powder · काली मिर्च | ₹480 | 🔥 Popular | 12 months |
+| 28 | 🍋 Chaat Masala | Chaat Masala · चाट मसाला | ₹150 | ⭐ Must-Have | 12 months |
+| 29 | 🫙 Kitchen King Masala | Kitchen King · किचन किंग | ₹190 | ⭐ Must-Have | 12 months |
+| 30 | 🍅 Pav Bhaji Masala | Pav Bhaji Masala · पाव भाजी | ₹170 | 🔥 Popular | 12 months |
+| 31 | 🥣 Sambhar Masala | Sambhar Masala · सांभर मसाला | ₹160 | 🔥 Popular | 12 months |
+| 32 | 🌶️ Kashmiri Red Chillies (Whole) | Kashmiri Mirch · कश्मीरी मिर्च | ₹320 | 🔥 Popular | 12 months |
+| 33 | ⬛ Kala Namak (Black Salt) | Kala Namak · काला नमक | ₹90 | ⭐ Must-Have | 12 months |
+| 34 | 🥭 Amchur (Dry Mango Powder) | Amchur · अमचूर | ₹180 | ⭐ Must-Have | 12 months |
+| 35 | ⚪ Safed Mirch (White Pepper) | Safed Mirch · सफेद मिर्च | ₹620 | 💎 Premium | 12 months |
