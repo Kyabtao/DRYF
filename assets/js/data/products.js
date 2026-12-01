@@ -94,7 +94,6 @@ const RAW = [
 ["Couverture Chocolate Callets","Couverture · कुवर्चर","chocolate",520,"🎂",3,"9–12 months","Real-cocoa-butter baking chocolate for pros"],
 /* ---- ROASTED & MASALA SNACKS ---- */
 ["Peri Peri Almonds","Peri Peri Badam · पेरी पेरी बादाम","snacks",640,"🔥",2,"4–6 months","Spicy roasted almonds; young snackers' favourite"],
-["Smoked Almonds","Smoked Badam · स्मोक्ड बादाम","snacks",660,"🔥",3,"4–6 months","Premium smoky flavour — party & bar snack"],
 ["Masala Cashews","Masala Kaju · मसाला काजू","snacks",690,"🌶️",1,"4–6 months","Chaat-masala cashews; tea-time bestseller"],
 ["Black Pepper Cashews","Kali Mirch Kaju · काली मिर्च काजू","snacks",690,"🌶️",2,"4–6 months","Mild-spicy premium flavour for gifting & travel"],
 ["Roasted Salted Makhana","Namkeen Makhana · मखाना","snacks",290,"🍿",1,"3–4 months","Light guilt-free snack; office & travel packs"],
@@ -122,7 +121,6 @@ const RAW = [
 
 /* ---- MORE PRODUCTS (added for demo e-commerce) ---- */
 const EXTRA = [
-["Cashews W180 King Size","Kaju W180 · काजू W180","nuts",920,"👑",3,"5–6 months","Extra-large king cashews; showpiece premium grade"],
 ["Safawi Dates","Safawi Khajoor · सफ़ावी खजूर","dates",620,"🌴",2,"6–12 months","Dark, chewy Madinah dates; Ramzan premium seller"],
 ["Sukkari Dates","Sukkari Khajoor · सुक्करी खजूर","dates",540,"🌴",2,"6 months","Golden crunchy-sweet 'royal' dates from Qassim"],
 ["Mabroom Dates","Mabroom Khajoor · मबरूम खजूर","dates",780,"🌴",3,"6–12 months","Long, elegant premium dates for gifting"],
@@ -398,7 +396,24 @@ const EXTRA6 = [
 /* gifts */
 ["Mini Dry Fruit Gift Box 250g","Mini Gift Box · मिनी गिफ्ट बॉक्स","gifts",549,"🎀",1,"— (pack fresh)","Compact premium box; return gifts & office desks"],
 ];
-RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6);
+/* ---- GAP FILL 6: pantry pulses/drinks, flavoured cashew grades,
+   fig candy and the fresh-tender-coconut drink ---- */
+const RESTORED = [
+["Cashews W180 King Size","Kaju W180 · काजू W180","nuts",920,"👑",3,"5–6 months","Extra-large king cashews; showpiece premium grade"],
+["Smoked Almonds","Smoked Badam · स्मोक्ड बादाम","snacks",660,"🔥",3,"4–6 months","Premium smoky flavour — party & bar snack"],
+];
+const EXTRA7 = [
+/* pantry — pulses & drinks */
+["Kala Chana (Black Chickpeas)","Kala Chana · काला चना","pantry",120,"⚫",1,"12 months","Protein-rich pulse; sprouting & vrat recipes"],
+["Rajma (Red Kidney Beans)","Rajma · राजमा","pantry",180,"🔴",1,"12 months","North-Indian staple; strong weekly repeat"],
+["Nariyal Pani (Tender Coconut)","Nariyal Pani · नारियल पानी","pantry",80,"🥥",2,"2–3 days","Fresh tender coconut; instant summer bestseller"],
+["Sattu Drink Mix (Namkeen)","Namkeen Sattu Mix · सत्तू ड्रिंक","pantry",220,"🥤",2,"6 months","Ready spiced sattu for the summer cooler; impulse buy"],
+/* nuts — grades & flavours */
+["Watermelon Seeds Kernels (Magaj Giri)","Magaj Giri · मगज गिरी","seeds",560,"🌰",2,"6 months","Shelled watermelon kernels — no shelling, kheer & sweets"],
+/* sweets */
+["Anjeer Dry Fruit Candy","Anjeer Candy · अंजीर कैंडी","sweets",640,"🟤",2,"20–25 days","Fig & nut candy discs; sugar-free-friendly gifting"],
+];
+RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED);
 export const LEVEL_TXT = {1:"⭐ Must-Have",2:"🔥 Popular",3:"💎 Premium / Exotic"};
 const CAT_IMG_POS = ["center","top","bottom","left","right"];
 
@@ -433,7 +448,8 @@ export const PRODUCT_IMG_MAP = [
   [["black pepper", "cloves", "clove"], P("whole-spices.jpg")],
   [["choco coated date", "choco stuffed date", "chocolate stuffed date"], P("choco-date-bites.jpg")],
   [["stuffed"], P("stuffed-dates.jpg")],
-  [["chuara", "dry dates"], P("dry-dates.jpg")],
+  [["dry dates black", "chuara black"], P("dry-dates.jpg")],
+  [["chuara", "dry dates"], P("dates-chuara.jpg")],
   [["soan papdi"], P("soan-papdi.jpg")],
   [["jeera", "cumin", "ajwain", "caraway"], P("cumin-seeds.jpg")],
   [["chana jor garam"], P("chana-jor-garam.jpg")],
@@ -448,6 +464,7 @@ export const PRODUCT_IMG_MAP = [
   [["jalebi"], P("jalebi.jpg")],
   [["rasmalai"], P("rasmalai.jpg")],
   [["papad"], P("papad.jpg")],
+  [["sattu drink", "namkeen sattu"], P("sattu-drink.jpg")],
   [["sattu"], P("sattu.jpg")],
   [["kewra"], P("kewra-water.jpg")],
   [["rose water", "gulab jal"], P("rose-water.jpg")],
@@ -455,6 +472,14 @@ export const PRODUCT_IMG_MAP = [
   [["sunflower seed kernel", "sunflower seeds shelled", "sunflower hearts"], P("sunflower-kernels.jpg")],
   [["muskmelon seeds (magaj) premium", "kharbooja"], P("magaj-muskmelon.jpg")],
   [["mini dry fruit gift box"], P("mini-gift-box.jpg")],
+  [["watermelon seed kernel", "magaj giri"], P("watermelon-seed-kernels.jpg")],
+  [["smoked almond"], P("smoked-almonds.jpg")],
+  [["kala chana", "black chickpea"], P("kala-chana.jpg")],
+  [["rajma", "kidney bean"], P("rajma.jpg")],
+  [["anjeer dry fruit candy", "fig candy"], P("fruit-fig-candy.jpg")],
+  [["nariyal pani", "tender coconut"], P("nariyal-pani.jpg")],
+  [["choco-coated cashew", "choco cashew"], P("choco-cashews.jpg")],
+  [["cashew w180", "kaju w180", "king size"], P("cashew-w180.jpg")],
   [["kashmiri red chilli", "kashmiri mirch"], P("kashmiri-chillies.jpg")],
   [["red chill"], P("red-chillies.jpg")],
   [["ajwa", "safawi"], P("ajwa-dates.jpg")],

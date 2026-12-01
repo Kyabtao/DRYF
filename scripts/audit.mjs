@@ -147,7 +147,9 @@ check("specific photos: dark-choc/truffles/cocoa/sunflower/flax/sesame/magaj/bar
   products.find(p=>p.name==="Cornflakes Mixture")?.img.includes("products/namkeen"));
 check("specific photos: stuffed/dry-dates/soan/hot-choc/apricot/sabja/quinoa/amla/cumin/chilli",
   products.find(p=>p.name==="Stuffed Medjool Dates Box")?.img.includes("products/stuffed-dates") &&
-  products.find(p=>p.name.startsWith("Dry Dates Yellow"))?.img.includes("products/dry-dates") &&
+  products.find(p=>p.name==="Dry Dates Black (Chuara)")?.img.includes("products/dry-dates") &&
+  products.find(p=>p.name==="Choco-Coated Cashews")?.img.includes("products/choco-cashews") &&
+  products.find(p=>p.name.startsWith("Dry Dates Yellow"))?.img.includes("products/dates-chuara") &&
   products.find(p=>p.name==="Dry Fruit Soan Papdi")?.img.includes("products/soan-papdi") &&
   products.find(p=>p.name==="Hot Chocolate Premix")?.img.includes("products/hot-chocolate") &&
   products.find(p=>p.name==="Dried Apricots Turkish")?.img.includes("products/apricots") &&
@@ -222,7 +224,7 @@ check("specific photos: gond-laddoo/almond-slices/masala-almonds/masala-cashews/
   products.find(p=>p.name==="Gond ke Laddoo")?.img.includes("products/gond-laddoo") &&
   products.find(p=>p.name==="Almond Slices (Badam Katran)")?.img.includes("products/almond-slices") &&
   products.find(p=>p.name==="Peri Peri Almonds")?.img.includes("products/masala-almonds") &&
-  products.find(p=>p.name==="Smoked Almonds")?.img.includes("products/almonds") &&
+  products.find(p=>p.name==="Smoked Almonds")?.img.includes("products/smoked-almonds") &&
   products.find(p=>p.name==="Masala Cashews")?.img.includes("products/masala-cashews") &&
   products.find(p=>p.name==="Cashew Splits & Pieces")?.img.includes("products/cashew-pieces") &&
   products.find(p=>p.name==="Peri Peri Makhana")?.img.includes("products/masala-makhana") &&
@@ -231,7 +233,7 @@ check("specific photos: gond-laddoo/almond-slices/masala-almonds/masala-cashews/
   products.find(p=>p.name==="Roasted Soya Nuts")?.img.endsWith("categories/snacks.jpg") &&
   products.find(p=>p.name==="Choco-Coated Almonds")?.img.includes("products/choco-almonds") &&
   products.find(p=>p.name==="Choco-Coated Blueberries")?.img.includes("products/choco-berries") &&
-  products.find(p=>p.name==="Choco-Coated Cashews")?.img.includes("products/choco-nuts"));
+  products.find(p=>p.name==="Sugar-Coated Fennel (Mishri Saunf)")?.img.includes("products/choco-nuts"));
 
 check("specific photos: date typologies/date-powder/cardamoms/nutmeg-mace/star-anise/bay/oats/peanut-butter",
   products.find(p=>p.name==="Mabroom Dates")?.img.includes("products/dates-dark") &&
@@ -318,6 +320,27 @@ check("photo-split batch: poha/berry singles/exotic-nut singles/kaju katli",
   products.find(p=>p.name==="Pine Nuts (Chilgoza)")?.img.includes("products/pine-nuts") &&
   products.find(p=>p.name==="Brazil Nuts")?.img.includes("products/brazil-nuts") &&
   products.find(p=>p.name==="Kaju Katli Style Mewa Barfi")?.img.includes("products/kaju-katli"));
+check("gap-fill 6: pulses, cashew grade, magaj kernels, fig candy, tender coconut",
+  ["Kala Chana (Black Chickpeas)","Rajma (Red Kidney Beans)","Nariyal Pani (Tender Coconut)","Sattu Drink Mix (Namkeen)",
+   "Watermelon Seeds Kernels (Magaj Giri)","Anjeer Dry Fruit Candy"].every(n => products.some(p => p.name===n)) &&
+  products.find(p=>p.name==="Kala Chana (Black Chickpeas)")?.img.includes("products/kala-chana") &&
+  products.find(p=>p.name==="Rajma (Red Kidney Beans)")?.img.includes("products/rajma") &&
+  products.find(p=>p.name==="Nariyal Pani (Tender Coconut)")?.img.includes("products/nariyal-pani") &&
+  products.find(p=>p.name==="Sattu Drink Mix (Namkeen)")?.img.includes("products/sattu-drink") &&
+  products.find(p=>p.name==="Sattu (Roasted Gram Flour)")?.img.includes("products/sattu.jpg") &&
+  products.find(p=>p.name==="Watermelon Seeds Kernels (Magaj Giri)")?.img.includes("products/watermelon-seed-kernels") &&
+  products.find(p=>p.name==="Watermelon Seeds (Magaj)")?.img.includes("products/magaj-seeds") &&
+  products.find(p=>p.name==="Anjeer Dry Fruit Candy")?.img.includes("products/fruit-fig-candy") &&
+  products.find(p=>p.name==="Anjeer Dry Fruit Roll")?.img.includes("products/dry-fruit-bites") &&
+  products.find(p=>p.name==="Cashews W180 King Size")?.img.includes("products/cashew-w180") &&
+  products.find(p=>p.name==="Cashews W240")?.img.includes("products/cashews.jpg") &&
+  products.find(p=>p.name==="Choco-Coated Cashews")?.img.includes("products/choco-cashews") &&
+  products.find(p=>p.name==="Smoked Almonds")?.img.includes("products/smoked-almonds") &&
+  products.find(p=>p.name==="Dry Dates Yellow (Chuara)")?.img.includes("products/dates-chuara") &&
+  products.find(p=>p.name==="Dry Dates Black (Chuara)")?.img.includes("products/dry-dates"));
+check("no duplicate product names after gap-fill 6",
+  new Set(products.map(p=>p.name)).size === products.length &&
+  products.some(p => p.name==="Smoked Almonds") && products.some(p => p.name==="Cashews W180 King Size"));
 check("gap-fill 5: jalebi, rasmalai, papad, sattu, floral waters, seed kernels, mini box",
   ["Jalebi (Pack)","Rasmalai (Pack)","Papad (Urad)","Sattu (Roasted Gram Flour)","Rose Water","Kewra Water",
    "Pumpkin Seed Kernels","Sunflower Seed Kernels","Muskmelon Seeds (Magaj) Premium","Mini Dry Fruit Gift Box 250g"]
