@@ -320,6 +320,26 @@ check("photo-split batch: poha/berry singles/exotic-nut singles/kaju katli",
   products.find(p=>p.name==="Pine Nuts (Chilgoza)")?.img.includes("products/pine-nuts") &&
   products.find(p=>p.name==="Brazil Nuts")?.img.includes("products/brazil-nuts") &&
   products.find(p=>p.name==="Kaju Katli Style Mewa Barfi")?.img.includes("products/kaju-katli"));
+check("gap-fill 7: kulfi mix, rose petals, choco variety, premium hamper tiers",
+  ["Kulfi Mix (Malai)","Dried Rose Petals (Gulab Patti)","Navratan Mixture (Premium)","Rakhi Special Gift Box",
+   "Get Well Soon Hamper (Premium)","Baby Shower Gift Hamper (Premium)"].every(n => products.some(p => p.name===n)) &&
+  products.find(p=>p.name==="Kulfi Mix (Malai)")?.img.includes("products/kulfi-mix") &&
+  products.find(p=>p.name==="Dried Rose Petals (Gulab Patti)")?.img.includes("products/rose-petals") &&
+  products.find(p=>p.name==="Gulkand (Rose Petal Preserve)")?.img.includes("products/gulkand") &&
+  products.find(p=>p.name==="Rose Water")?.img.includes("products/rose-water") &&
+  products.find(p=>p.name==="Rose Syrup (Gulab Sharbat)")?.img.includes("products/flavoured-water") &&
+  products.find(p=>p.name==="Sugar-Free Healthy Hamper")?.img.includes("products/gift-hamper-sugarfree") &&
+  products.find(p=>p.name==="Rakhi Special Gift Box")?.img.includes("products/gift-hamper-rakhi") &&
+  products.find(p=>p.name==="Rakhi Special Hamper")?.img.endsWith("categories/gift.jpg") &&
+  products.find(p=>p.name==="Get Well Soon Hamper (Premium)")?.img.includes("products/getwell-hamper") &&
+  products.find(p=>p.name==="Baby Shower Gift Hamper (Premium)")?.img.includes("products/babyshower-hamper") &&
+  products.find(p=>p.name==="Navratan Mixture (Premium)")?.img.includes("products/namkeen-navratan") &&
+  products.find(p=>p.name==="White Choco Chips")?.img.includes("products/white-choco-chips") &&
+  products.find(p=>p.name==="Dark Choco Chips")?.img.includes("products/cocoa-baking") &&
+  products.find(p=>p.name==="Couverture Chocolate Callets")?.img.includes("products/couverture") &&
+  products.find(p=>p.name==="Chocolate Fudge (Homestyle)")?.img.includes("products/choco-fudge") &&
+  products.find(p=>p.name==="Assorted Truffles")?.img.includes("products/truffles") &&
+  products.find(p=>p.name==="Choco-Coated Cashews")?.img.includes("products/choco-cashews"));
 check("gap-fill 6: pulses, cashew grade, magaj kernels, fig candy, tender coconut",
   ["Kala Chana (Black Chickpeas)","Rajma (Red Kidney Beans)","Nariyal Pani (Tender Coconut)","Sattu Drink Mix (Namkeen)",
    "Watermelon Seeds Kernels (Magaj Giri)","Anjeer Dry Fruit Candy"].every(n => products.some(p => p.name===n)) &&

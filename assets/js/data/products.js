@@ -413,7 +413,21 @@ const EXTRA7 = [
 /* sweets */
 ["Anjeer Dry Fruit Candy","Anjeer Candy · अंजीर कैंडी","sweets",640,"🟤",2,"20–25 days","Fig & nut candy discs; sugar-free-friendly gifting"],
 ];
-RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED);
+/* ---- GAP FILL 7: dessert mixes, rose petals, choco cashews,
+   more hamper tiers & chocolate-melting variety ---- */
+const EXTRA8 = [
+/* pantry — dessert mixes & petals */
+["Kulfi Mix (Malai)","Kulfi Mix · कुल्फी मिक्स","pantry",340,"🍦",2,"9 months","Instant malai kulfi mix; summer freezer seller"],
+["Dried Rose Petals (Gulab Patti)","Gulab Patti · गुलाब पत्ती","pantry",280,"🌸",2,"12 months","For thandai, gulkand, puja & tea blends"],
+/* chocolate */
+/* snacks */
+["Navratan Mixture (Premium)","Navratan Mixture · नवरतन","snacks",220,"🥨",2,"3 months","Nine-ingredient premium mixture; festive gifting tin"],
+/* gifts */
+["Rakhi Special Gift Box","Rakhi Box · राखी गिफ्ट बॉक्स","gifts",1049,"🎀",2,"— (pack fresh)","Rakhi + roli-chawal + mithai tray; festival season"],
+["Get Well Soon Hamper (Premium)","Premium Get Well Hamper · गेट वेल हैम्पर","gifts",1449,"💐",2,"— (pack fresh)","Walnuts, berries & seeds for hospital & recovery visits"],
+["Baby Shower Gift Hamper (Premium)","Premium Baby Shower Hamper · बेबी शावर","gifts",1599,"🍼",3,"— (pack fresh)","Pastel basket with nuts, dry fruit & chocolates"],
+];
+RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED, ...EXTRA8);
 export const LEVEL_TXT = {1:"⭐ Must-Have",2:"🔥 Popular",3:"💎 Premium / Exotic"};
 const CAT_IMG_POS = ["center","top","bottom","left","right"];
 
@@ -480,6 +494,17 @@ export const PRODUCT_IMG_MAP = [
   [["nariyal pani", "tender coconut"], P("nariyal-pani.jpg")],
   [["choco-coated cashew", "choco cashew"], P("choco-cashews.jpg")],
   [["cashew w180", "kaju w180", "king size"], P("cashew-w180.jpg")],
+  [["kulfi"], P("kulfi-mix.jpg")],
+  [["gulkand"], P("gulkand.jpg")],
+  [["gulab patti"], P("rose-petals.jpg")],
+  [["sugar-free healthy", "sugar free hamper"], P("gift-hamper-sugarfree.jpg")],
+  [["rakhi special gift", "rakhi box"], P("gift-hamper-rakhi.jpg")],
+  [["get well soon hamper (premium)", "premium get well"], P("getwell-hamper.jpg")],
+  [["baby shower gift hamper (premium)", "premium baby shower"], P("babyshower-hamper.jpg")],
+  [["navratan mixture (premium)", "premium navratan"], P("namkeen-navratan.jpg")],
+  [["white choco chip", "white chocolate chip"], P("white-choco-chips.jpg")],
+  [["couverture", "callets"], P("couverture.jpg")],
+  [["choco fudge", "chocolate fudge"], P("choco-fudge.jpg")],
   [["kashmiri red chilli", "kashmiri mirch"], P("kashmiri-chillies.jpg")],
   [["red chill"], P("red-chillies.jpg")],
   [["ajwa", "safawi"], P("ajwa-dates.jpg")],
@@ -515,7 +540,6 @@ export const PRODUCT_IMG_MAP = [
   [["sabudana", "tapioca"], P("sabudana.jpg")],
   [["makhana flour", "makhana atta"], P("makhana-flour.jpg")],
   [["date syrup", "khajoor syrup"], P("dates-syrup.jpg")],
-  [["gulkand"], P("gulkand.jpg")],
   [["khus sharbat", "khus syrup", "vetiver"], P("khus-syrup.jpg")],
   [["rose syrup", "gulab sharbat"], P("flavoured-water.jpg")],
   [["kids mewa", "kids dry fruit", "children"], P("dry-fruit-powder.jpg")],
@@ -557,7 +581,7 @@ export const PRODUCT_IMG_MAP = [
   [["__cat:spices"], "assets/images/categories/spices.jpg"],
   [["__cat:dates"], "assets/images/categories/dates.jpg"],
   /* ingredient-specific photos */
-  [["coated", "choco-coated", "choco almond", "choco cashew", "choco raisin", "choco strawberr", "choco blueberr"], P("choco-nuts.jpg")],
+  [["coated", "choco-coated", "choco almond", "choco raisin", "choco strawberr", "choco blueberr"], P("choco-nuts.jpg")],
   [["makhana"], P("makhana.jpg")],
   [["honey", "shahad"], P("honey.jpg")],
   [["peanut butter"], P("peanut-butter.jpg")],
