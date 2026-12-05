@@ -139,7 +139,7 @@ check("specific photos: dark-choc/truffles/cocoa/sunflower/flax/sesame/magaj/bar
   products.find(p=>p.name==="Sunflower Seeds")?.img.includes("products/sunflower-seeds") &&
   products.find(p=>p.name==="Flax Seeds (Alsi)")?.img.includes("products/flax-seeds") &&
   products.find(p=>p.name==="Sesame Seeds White")?.img.includes("products/sesame-seeds") &&
-  products.find(p=>p.name.startsWith("Watermelon Seeds"))?.img.includes("products/magaj-seeds") &&
+  products.find(p=>p.name==="Char Magaj Mix")?.img.includes("products/magaj-seeds") &&
   products.find(p=>p.name==="Badam Barfi")?.img.includes("products/barfi") &&
   products.find(p=>p.name==="Peanut Chikki")?.img.includes("products/chikki") &&
   products.find(p=>p.name==="Black Pepper Whole")?.img.includes("products/whole-spices") &&
@@ -320,6 +320,29 @@ check("photo-split batch: poha/berry singles/exotic-nut singles/kaju katli",
   products.find(p=>p.name==="Pine Nuts (Chilgoza)")?.img.includes("products/pine-nuts") &&
   products.find(p=>p.name==="Brazil Nuts")?.img.includes("products/brazil-nuts") &&
   products.find(p=>p.name==="Kaju Katli Style Mewa Barfi")?.img.includes("products/kaju-katli"));
+check("gap-fill 8: chaas, jaljeera, thin poha, gond panjiri + 10 photo splits",
+  ["Chaas Masala Mix","Jaljeera Powder","Thin Poha (Patal Poha)","Gond Panjiri (Pack)"].every(n => products.some(p => p.name===n)) &&
+  products.find(p=>p.name==="Chaas Masala Mix")?.img.includes("products/chaas-mix") &&
+  products.find(p=>p.name==="Jaljeera Powder")?.img.includes("products/jaljeera") &&
+  products.find(p=>p.name==="Cumin Seeds (Jeera)")?.img.includes("products/cumin-seeds") &&
+  products.find(p=>p.name==="Thin Poha (Patal Poha)")?.img.includes("products/poha") &&
+  products.find(p=>p.name==="Gond Panjiri (Pack)")?.img.includes("products/panjiri-mix") &&
+  products.find(p=>p.name==="Dry Fruit Panjeeri")?.img.includes("products/panjeeri") &&
+  products.find(p=>p.name==="Gond ke Laddoo")?.img.includes("products/gond-laddoo") &&
+  products.find(p=>p.name==="Watermelon Seeds (Magaj)")?.img.includes("products/magaj-watermelon") &&
+  products.find(p=>p.name==="Char Magaj Mix")?.img.includes("products/magaj-seeds") &&
+  products.find(p=>p.name==="Kabkab Dates")?.img.includes("products/kabkab-dates") &&
+  products.find(p=>p.name==="Mabroom Dates")?.img.includes("products/dates-dark") &&
+  products.find(p=>p.name==="Dark Chocolate 70%")?.img.includes("products/dark-70-chocolate") &&
+  products.find(p=>p.name==="Dark Chocolate 85%")?.img.includes("products/dark-chocolate.jpg") &&
+  products.find(p=>p.name==="Granola Bars (Box of 6)")?.img.includes("products/granola-bars") &&
+  products.find(p=>p.name==="Fruit & Nut Granola")?.img.includes("products/granola.jpg") &&
+  products.find(p=>p.name==="Butterscotch Crunch Nuts")?.img.includes("products/butter-toffee") &&
+  products.find(p=>p.name==="Pistachio Kernels Plain")?.img.includes("products/pistachio-kernels") &&
+  products.find(p=>p.name==="Pistachios Salted Irani")?.img.includes("products/pistachios") &&
+  products.find(p=>p.name==="Walnuts Kashmiri Kernels")?.img.includes("products/walnut-kernels") &&
+  products.find(p=>p.name==="Walnuts in Shell Chile")?.img.includes("products/walnuts") &&
+  products.find(p=>p.name==="Kashmiri Mamra Walnut Kernels")?.img.includes("products/walnut-kernels"));
 check("gap-fill 7: kulfi mix, rose petals, choco variety, premium hamper tiers",
   ["Kulfi Mix (Malai)","Dried Rose Petals (Gulab Patti)","Navratan Mixture (Premium)","Rakhi Special Gift Box",
    "Get Well Soon Hamper (Premium)","Baby Shower Gift Hamper (Premium)"].every(n => products.some(p => p.name===n)) &&
@@ -349,7 +372,7 @@ check("gap-fill 6: pulses, cashew grade, magaj kernels, fig candy, tender coconu
   products.find(p=>p.name==="Sattu Drink Mix (Namkeen)")?.img.includes("products/sattu-drink") &&
   products.find(p=>p.name==="Sattu (Roasted Gram Flour)")?.img.includes("products/sattu.jpg") &&
   products.find(p=>p.name==="Watermelon Seeds Kernels (Magaj Giri)")?.img.includes("products/watermelon-seed-kernels") &&
-  products.find(p=>p.name==="Watermelon Seeds (Magaj)")?.img.includes("products/magaj-seeds") &&
+  products.find(p=>p.name==="Watermelon Seeds (Magaj)")?.img.includes("products/magaj-watermelon") &&
   products.find(p=>p.name==="Anjeer Dry Fruit Candy")?.img.includes("products/fruit-fig-candy") &&
   products.find(p=>p.name==="Anjeer Dry Fruit Roll")?.img.includes("products/dry-fruit-bites") &&
   products.find(p=>p.name==="Cashews W180 King Size")?.img.includes("products/cashew-w180") &&
@@ -446,7 +469,7 @@ check("photo-split batch 2: laddoo varieties, gift boxes, sweets, bhel, nibs, ma
   products.find(p=>p.name==="Dark Choco Chips")?.img.includes("products/cocoa-baking") &&
   products.find(p=>p.name==="Almonds Mamra Premium")?.img.includes("products/mamra-almonds") &&
   products.find(p=>p.name==="Almonds California")?.img.includes("products/almonds") &&
-  products.find(p=>p.name==="Kashmiri Mamra Walnut Kernels")?.img.includes("products/walnuts"));
+  products.find(p=>p.name==="Walnuts in Shell Chile")?.img.includes("products/walnuts"));
 check("nut/berry splits did not leak into flavours or spreads",
   products.find(p=>p.name==="Hazelnut Chocolate")?.img.endsWith("categories/chocolate.jpg") &&
   products.find(p=>p.name==="Hazelnut Chocolate Spread")?.img.includes("products/nut-butter") &&

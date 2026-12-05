@@ -1,4 +1,4 @@
-# DRYF — Full Product List (338 products)
+# DRYF — Full Product List (342 products)
 
 Auto-generated from `assets/js/data/products.js` — run `npm run docs:products` to refresh.
 Prices are indicative demo prices per 500g (gift hampers per box). Product photos: verified local photos in assets/images/products/ and assets/images/categories/ (see PRODUCT_IMG_MAP in the data file) - no external stock URLs.
@@ -265,7 +265,7 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 29 | 💐 Get Well Soon Hamper (Premium) | Premium Get Well Hamper · गेट वेल हैम्पर | ₹1449 | 🔥 Popular | — (pack fresh) |
 | 30 | 🍼 Baby Shower Gift Hamper (Premium) | Premium Baby Shower Hamper · बेबी शावर | ₹1599 | 💎 Premium | — (pack fresh) |
 
-## 🍬 Indian Sweets & Traditional — भारतीय मिठास (33)
+## 🍬 Indian Sweets & Traditional — भारतीय मिठास (34)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -302,8 +302,9 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 31 | 🟠 Jalebi (Pack) | Jalebi · जलेबी | ₹260 | ⭐ Must-Have | 2–3 days |
 | 32 | 🤍 Rasmalai (Pack) | Rasmalai · रसमलाई | ₹420 | 🔥 Popular | 5–7 days |
 | 33 | 🟤 Anjeer Dry Fruit Candy | Anjeer Candy · अंजीर कैंडी | ₹640 | 🔥 Popular | 20–25 days |
+| 34 | 🟤 Gond Panjiri (Pack) | Gond Panjiri · गोंद पंजीरी | ₹540 | 🔥 Popular | 20–25 days |
 
-## 🍯 Health Pantry & More — हेल्थ पैंट्री (43)
+## 🍯 Health Pantry & More — हेल्थ पैंट्री (46)
 
 | # | Product | Hindi | Price ₹/500g | Level | Shelf life |
 |---|---|---|---:|---|---|
@@ -350,6 +351,9 @@ Prices are indicative demo prices per 500g (gift hampers per box). Product photo
 | 41 | 🥤 Sattu Drink Mix (Namkeen) | Namkeen Sattu Mix · सत्तू ड्रिंक | ₹220 | 🔥 Popular | 6 months |
 | 42 | 🍦 Kulfi Mix (Malai) | Kulfi Mix · कुल्फी मिक्स | ₹340 | 🔥 Popular | 9 months |
 | 43 | 🌸 Dried Rose Petals (Gulab Patti) | Gulab Patti · गुलाब पत्ती | ₹280 | 🔥 Popular | 12 months |
+| 44 | 🥛 Chaas Masala Mix | Chaas Masala · छाछ मसाला | ₹190 | 🔥 Popular | 9 months |
+| 45 | 🌿 Jaljeera Powder | Jaljeera · जलजीरा | ₹170 | ⭐ Must-Have | 12 months |
+| 46 | ⚪ Thin Poha (Patal Poha) | Patal Poha · पतला पोहा | ₹95 | ⭐ Must-Have | 6 months |
 
 ## 🌶️ Whole Spices & Masalas — साबुत मसाले (35)
 

@@ -427,7 +427,16 @@ const EXTRA8 = [
 ["Get Well Soon Hamper (Premium)","Premium Get Well Hamper · गेट वेल हैम्पर","gifts",1449,"💐",2,"— (pack fresh)","Walnuts, berries & seeds for hospital & recovery visits"],
 ["Baby Shower Gift Hamper (Premium)","Premium Baby Shower Hamper · बेबी शावर","gifts",1599,"🍼",3,"— (pack fresh)","Pastel basket with nuts, dry fruit & chocolates"],
 ];
-RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED, ...EXTRA8);
+/* ---- GAP FILL 8: summer drink mixes, panjiri, thin poha ---- */
+const EXTRA9 = [
+/* pantry — drink mixes & breakfast */
+["Chaas Masala Mix","Chaas Masala · छाछ मसाला","pantry",190,"🥛",2,"9 months","Spiced buttermilk mix; summer cooler, high repeat"],
+["Jaljeera Powder","Jaljeera · जलजीरा","pantry",170,"🌿",1,"12 months","Tangy cumin-mint drink powder; ₹20-a-glass margin"],
+["Thin Poha (Patal Poha)","Patal Poha · पतला पोहा","pantry",95,"⚪",1,"6 months","Fine poha for chivda & upma; second poha grade"],
+/* sweets */
+["Gond Panjiri (Pack)","Gond Panjiri · गोंद पंजीरी","sweets",540,"🟤",2,"20–25 days","Winter nutrition mix; pairs with gond laddoo"],
+];
+RAW.push(...EXTRA, ...MORE, ...DATES_MORE, ...EXTRA2, ...EXTRA3, ...EXTRA4, ...EXTRA5, ...EXTRA6, ...EXTRA7, ...RESTORED, ...EXTRA8, ...EXTRA9);
 export const LEVEL_TXT = {1:"⭐ Must-Have",2:"🔥 Popular",3:"💎 Premium / Exotic"};
 const CAT_IMG_POS = ["center","top","bottom","left","right"];
 
@@ -465,6 +474,7 @@ export const PRODUCT_IMG_MAP = [
   [["dry dates black", "chuara black"], P("dry-dates.jpg")],
   [["chuara", "dry dates"], P("dates-chuara.jpg")],
   [["soan papdi"], P("soan-papdi.jpg")],
+  [["jaljeera"], P("jaljeera.jpg")],
   [["jeera", "cumin", "ajwain", "caraway"], P("cumin-seeds.jpg")],
   [["chana jor garam"], P("chana-jor-garam.jpg")],
   [["kesar peda", "kesar peda"], P("kesar-peda.jpg")],
@@ -505,6 +515,16 @@ export const PRODUCT_IMG_MAP = [
   [["white choco chip", "white chocolate chip"], P("white-choco-chips.jpg")],
   [["couverture", "callets"], P("couverture.jpg")],
   [["choco fudge", "chocolate fudge"], P("choco-fudge.jpg")],
+  [["chaas masala", "buttermilk"], P("chaas-mix.jpg")],
+  [["thin poha", "patal poha"], P("poha.jpg")],
+  [["gond panjiri", "panjiri mix"], P("panjiri-mix.jpg")],
+  [["magaj watermelon", "watermelon seeds (magaj)"], P("magaj-watermelon.jpg")],
+  [["kabkab"], P("kabkab-dates.jpg")],
+  [["dark chocolate 70", "dark 70"], P("dark-70-chocolate.jpg")],
+  [["butterscotch"], P("butter-toffee.jpg")],
+  [["granola bar", "protein bar"], P("granola-bars.jpg")],
+  [["pistachio kernels"], P("pistachio-kernels.jpg")],
+  [["walnut kernels", "walnuts kashmiri"], P("walnut-kernels.jpg")],
   [["kashmiri red chilli", "kashmiri mirch"], P("kashmiri-chillies.jpg")],
   [["red chill"], P("red-chillies.jpg")],
   [["ajwa", "safawi"], P("ajwa-dates.jpg")],
